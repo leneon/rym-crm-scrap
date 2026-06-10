@@ -1,0 +1,207 @@
+/**
+ * UI partagée : détail arrêté (modal large + texte intégral)
+ * Inclus par detailImmeuble, listeArretes, fiches société / contact.
+ */
+
+/* Modal : utiliser presque toute la largeur de l’écran (pas seulement modal-xl centré étroit) */
+.modal-dialog.arrete-detail-modal-wide {
+    max-width: min(96vw, 1400px);
+    width: 100%;
+    margin: 1.75rem auto;
+}
+
+/* Contenu détail : occupe toute la largeur utile du modal */
+.arrete-detail-container {
+    max-width: 100%;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 2px;
+    padding-right: 2px;
+    box-sizing: border-box;
+}
+
+/* ── Rendu texte intégral arrêté ── */
+.arrete-block { padding: 8px 14px; border-radius: 8px; font-size: 1em; line-height: 1.7; }
+.arrete-block-icon { display:inline-block; width:20px; text-align:center; margin-right:4px; font-size:0.75em; opacity:0.6; }
+.arrete-section-vu          { background:#f8f9fa; border-left:4px solid #adb5bd; border-right:1px solid #e9ecef; color:#495057; box-shadow: 0 1px 2px rgba(15,23,42,0.04); }
+.arrete-section-considerant { background:#eaf2f8; border-left:4px solid #2980b9; border-right:1px solid #d6e4f0; color:#1a3c5e; box-shadow: 0 1px 2px rgba(15,23,42,0.04); }
+.arrete-section-arrete      { background:#e8f5e9; border-left:4px solid #27ae60; border-right:1px solid #c8e6c9; color:#1b5e20; font-weight:600; text-align:center; letter-spacing:2px; padding:12px 16px; box-shadow: 0 1px 2px rgba(15,23,42,0.04); }
+.arrete-section-article     { background:#f0faf4; border-left:4px solid #27ae60; border-right:1px solid #c8e6c9; color:#1a3c2e; padding:12px 16px; scroll-margin-top: 110px; box-shadow: 0 1px 2px rgba(15,23,42,0.04); }
+.arrete-article-title       { font-size:1em; font-weight:700; margin-bottom:6px; color:#1b5e20; text-align: left; }
+.arrete-section-annexe      { background:#fafaf8; border-left:4px solid #a9794e; border-right:1px solid #ebe5dc; color:#4a3b2a; scroll-margin-top: 110px; box-shadow: 0 1px 2px rgba(15,23,42,0.04); }
+.arrete-section-signataire  { background:#faf5ff; border-left:4px solid #8e44ad; border-right:1px solid #e8e0f0; color:#4a235a; font-style:italic; box-shadow: 0 1px 2px rgba(15,23,42,0.04); }
+/* Pied d’acte : reflow + alignement type courrier */
+.arrete-section-signataire.arrete-section-pied {
+    padding: 14px 18px 18px;
+    margin-top: 0.5rem;
+}
+.arrete-section-pied .arrete-block-icon {
+    display: none;
+}
+.arrete-pied {
+    padding: 0.35rem 0 0.15rem;
+}
+.arrete-pied-date {
+    text-align: left;
+    margin-bottom: 1.1rem;
+    font-style: italic;
+    color: #4a235a;
+    line-height: 1.55;
+    font-size: 0.95rem;
+}
+.arrete-pied-signature {
+    text-align: right;
+    max-width: 95%;
+    margin-left: auto;
+    font-style: italic;
+    line-height: 1.45;
+    color: #4a235a;
+    font-size: 0.95rem;
+    text-wrap: pretty;
+}
+.arrete-pied-signature-only {
+    margin-top: 0.15rem;
+}
+.arrete-list                { font-size:1em; line-height:1.65; margin-top:4px; margin-bottom:2px; padding-left: 1.25rem; }
+.arrete-list li             { margin-bottom:3px; }
+
+/* ── En-tête administratif (institution + fiche libellé / valeur) ── */
+.arrete-entete-institution {
+    text-align: center;
+    margin-bottom: 1.25rem;
+    padding: 1rem 1.25rem;
+    background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+.arrete-entete-org {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: #0f172a;
+    letter-spacing: 0.02em;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+.arrete-entete-service {
+    font-size: 0.95rem;
+    color: #475569;
+    margin-top: 0.35rem;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+.arrete-entete-fiche {
+    margin: 0 0 1.5rem 0;
+    padding: 0;
+}
+.arrete-entete-row {
+    display: grid;
+    grid-template-columns: minmax(140px, 260px) 1fr;
+    gap: 0.35rem 1.25rem;
+    padding: 0.65rem 0;
+    border-bottom: 1px solid #e8eef4;
+    align-items: start;
+}
+.arrete-entete-row:last-child {
+    border-bottom: none;
+}
+.arrete-entete-row dt {
+    margin: 0;
+    font-weight: 600;
+    font-size: 0.88rem;
+    color: #334155;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+.arrete-entete-row dd {
+    margin: 0;
+    font-size: 0.92rem;
+    color: #1e293b;
+    line-height: 1.55;
+}
+.arrete-entete-dd-only {
+    grid-column: 1 / -1;
+    font-size: 0.9rem;
+    color: #64748b;
+}
+.arrete-entete-row-orphan {
+    grid-template-columns: 1fr;
+}
+
+/* ── Carte "Texte intégral" ── */
+.arrete-ti-card              { overflow:hidden; border-radius: 8px; }
+.arrete-ti-header            {
+    background:linear-gradient(90deg,#eaf2f8 0%,#f5f9fc 50%,#eaf2f8 100%);
+    border-left:4px solid #2980b9; border-right:4px solid #2980b9;
+    cursor:pointer; transition:background .2s;
+    position: relative;
+    justify-content: center !important;
+    padding-left: 2.25rem;
+    padding-right: 2.25rem;
+    min-height: 3rem;
+}
+.arrete-ti-header > div:first-child { flex: 1; text-align: center; }
+.arrete-ti-header .toggle-icon { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); margin: 0 !important; }
+.arrete-ti-header:hover      { background:linear-gradient(90deg,#dde9f3 0%,#eef4f9 50%,#dde9f3 100%); }
+.arrete-ti-meta              { font-size:0.78rem; color:#607080; display: inline-block; }
+.arrete-ti-meta .dot         { display:inline-block; width:3px; height:3px; border-radius:50%; background:#b0bac5; vertical-align:middle; margin:0 6px; }
+.arrete-ti-toolbar           { background:#fbfcfe; border-bottom:1px solid #e5e9ef; padding:12px 16px; font-size:0.85rem; gap:10px 14px; position:sticky; top:0; z-index:3; justify-content: center; flex-wrap: wrap; }
+.arrete-ti-toolbar .btn      { border-color:#d9dfe6; background:#fff; color:#465566; }
+.arrete-ti-toolbar .btn:hover{ background:#f0f4f8; color:#0A1F44; }
+.arrete-ti-toolbar .btn.active { background:#2980b9; color:#fff; border-color:#2471a3; }
+.arrete-ti-search-wrap       { position:relative; max-width:340px; flex:1 1 240px; min-width: 180px; }
+.arrete-ti-search-wrap input { padding-left:30px; padding-right:54px; font-size:0.85rem; }
+.arrete-ti-search-wrap .fa-search { position:absolute; left:10px; top:50%; transform:translateY(-50%); color:#8a98a8; font-size:0.8rem; }
+.arrete-ti-search-count      { position:absolute; right:8px; top:50%; transform:translateY(-50%); font-size:0.72rem; color:#607080; background:#eef2f7; padding:1px 6px; border-radius:10px; min-width:36px; text-align:center; }
+.arrete-ti-toc               { padding:12px 16px; background:#fbfcfe; border-bottom:1px solid #eef2f7; font-size:0.78rem; max-height:120px; overflow-y:auto; position:sticky; top:52px; z-index:2; text-align: center; }
+.arrete-ti-toc-label         { display:block; color:#607080; font-weight:600; text-transform:uppercase; letter-spacing:0.5px; font-size:0.68rem; margin:0 auto 8px; }
+.arrete-ti-toc a             { display:inline-block; margin:3px 4px; padding:3px 10px; border-radius:12px; background:#eaf2f8; color:#1a3c5e; text-decoration:none; transition:all .15s; border:1px solid transparent; }
+.arrete-ti-toc a:hover       { background:#2980b9; color:#fff; }
+.arrete-ti-toc a.is-active   { background:#2980b9; color:#fff; border-color:#2471a3; }
+.arrete-ti-toc a.is-annexe   { background:#faf1e5; color:#7a5a2a; }
+.arrete-ti-toc a.is-annexe:hover,
+.arrete-ti-toc a.is-annexe.is-active { background:#a9794e; color:#fff; }
+.arrete-ti-paper-shell       { background: linear-gradient(180deg, #eef2f7 0%, #e8ecf2 100%); padding: 18px 12px 22px; }
+.arrete-ti-paper             {
+    background:#fff; padding:26px 28px; border-radius:8px;
+    font-family: Georgia, 'Cambria', 'Times New Roman', Times, serif;
+    font-size:0.95rem; line-height:1.85; color:#1f2a3a;
+    max-width: 100%;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    max-height:520px; overflow-y:auto;
+    transition: max-height .25s ease, font-size .15s ease;
+    border: 1px solid #d0d8e2;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.07);
+    box-sizing: border-box;
+}
+.arrete-ti-paper.ti-expanded { max-height: 82vh; }
+.arrete-ti-paper p           { margin-bottom:0.55em; text-align:justify; hyphens:auto; text-wrap: pretty; }
+.arrete-ti-paper .arrete-block { font-family: inherit; }
+.arrete-ti-paper::-webkit-scrollbar       { width:8px; }
+.arrete-ti-paper::-webkit-scrollbar-thumb { background:#c6ccd4; border-radius:4px; }
+.arrete-ti-paper::-webkit-scrollbar-thumb:hover { background:#97a1ad; }
+.arrete-ti-paper::-webkit-scrollbar-track { background:#f4f6f9; }
+.arrete-ti-hl                { background:#fff59d; padding:1px 2px; border-radius:2px; box-shadow:0 0 0 1px #fbc02d33; }
+.arrete-ti-hl.is-current     { background:#ffb74d; box-shadow:0 0 0 2px #ef6c0055; }
+.arrete-ti-fab               {
+    position:absolute; right:22px; bottom:16px; width:36px; height:36px; border-radius:50%;
+    background:#2980b9; color:#fff; border:none; box-shadow:0 3px 8px rgba(0,0,0,0.15);
+    opacity:0; transition:opacity .2s; cursor:pointer; z-index:4;
+}
+.arrete-ti-fab.is-visible    { opacity:0.95; }
+.arrete-ti-fab:hover         { background:#1f618d; opacity:1; }
+.arrete-texte-integral::-webkit-scrollbar       { width:6px; }
+.arrete-texte-integral::-webkit-scrollbar-thumb { background:#bdc3c7; border-radius:3px; }
+.arrete-texte-integral::-webkit-scrollbar-track { background:transparent; }
+
+@media (max-width: 576px) {
+    .arrete-entete-row {
+        grid-template-columns: 1fr;
+    }
+    .modal-dialog.arrete-detail-modal-wide { max-width: calc(100vw - 1rem); margin: 0.5rem auto; }
+    .arrete-detail-container { padding-left: 0; padding-right: 0; }
+    .arrete-ti-toolbar       { flex-direction:column; align-items:stretch; }
+    .arrete-ti-search-wrap   { max-width:100%; flex: 1 1 auto; }
+    .arrete-ti-paper-shell   { padding: 12px 8px 16px; }
+    .arrete-ti-paper         { padding:18px 14px; }
+    .arrete-ti-header        { padding-left: 1.75rem; padding-right: 1.75rem; }
+}

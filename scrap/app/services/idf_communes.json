@@ -1,0 +1,6332 @@
+﻿[
+    {
+        "departement_code":  "75",
+        "nom":  "Paris",
+        "code_insee":  "75056"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Achères-la-Forêt",
+        "code_insee":  "77001"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Amillis",
+        "code_insee":  "77002"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Amponville",
+        "code_insee":  "77003"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Andrezel",
+        "code_insee":  "77004"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Annet-sur-Marne",
+        "code_insee":  "77005"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Arbonne-la-Forêt",
+        "code_insee":  "77006"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Argentières",
+        "code_insee":  "77007"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Armentières-en-Brie",
+        "code_insee":  "77008"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Arville",
+        "code_insee":  "77009"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Aubepierre-Ozouer-le-Repos",
+        "code_insee":  "77010"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Aufferville",
+        "code_insee":  "77011"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Augers-en-Brie",
+        "code_insee":  "77012"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Aulnoy",
+        "code_insee":  "77013"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Avon",
+        "code_insee":  "77014"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Baby",
+        "code_insee":  "77015"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Bagneaux-sur-Loing",
+        "code_insee":  "77016"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Bailly-Romainvilliers",
+        "code_insee":  "77018"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Balloy",
+        "code_insee":  "77019"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Bannost-Villegagnon",
+        "code_insee":  "77020"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Barbey",
+        "code_insee":  "77021"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Barbizon",
+        "code_insee":  "77022"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Barcy",
+        "code_insee":  "77023"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Bassevelle",
+        "code_insee":  "77024"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Bazoches-lès-Bray",
+        "code_insee":  "77025"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Beauchery-Saint-Martin",
+        "code_insee":  "77026"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Beaumont-du-Gâtinais",
+        "code_insee":  "77027"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Beauvoir",
+        "code_insee":  "77029"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Bellot",
+        "code_insee":  "77030"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Bernay-Vilbert",
+        "code_insee":  "77031"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Beton-Bazoches",
+        "code_insee":  "77032"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Bezalles",
+        "code_insee":  "77033"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Blandy",
+        "code_insee":  "77034"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Blennes",
+        "code_insee":  "77035"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Boisdon",
+        "code_insee":  "77036"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Bois-le-Roi",
+        "code_insee":  "77037"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Boissettes",
+        "code_insee":  "77038"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Boissise-la-Bertrand",
+        "code_insee":  "77039"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Boissise-le-Roi",
+        "code_insee":  "77040"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Boissy-aux-Cailles",
+        "code_insee":  "77041"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Boissy-le-Châtel",
+        "code_insee":  "77042"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Boitron",
+        "code_insee":  "77043"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Bombon",
+        "code_insee":  "77044"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Bougligny",
+        "code_insee":  "77045"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Boulancourt",
+        "code_insee":  "77046"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Bouleurs",
+        "code_insee":  "77047"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Bourron-Marlotte",
+        "code_insee":  "77048"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Boutigny",
+        "code_insee":  "77049"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Bransles",
+        "code_insee":  "77050"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Bray-sur-Seine",
+        "code_insee":  "77051"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Bréau",
+        "code_insee":  "77052"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Brie-Comte-Robert",
+        "code_insee":  "77053"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "La Brosse-Montceaux",
+        "code_insee":  "77054"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Brou-sur-Chantereine",
+        "code_insee":  "77055"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Burcy",
+        "code_insee":  "77056"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Bussières",
+        "code_insee":  "77057"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Bussy-Saint-Georges",
+        "code_insee":  "77058"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Bussy-Saint-Martin",
+        "code_insee":  "77059"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Buthiers",
+        "code_insee":  "77060"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Cannes-Écluse",
+        "code_insee":  "77061"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Carnetin",
+        "code_insee":  "77062"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "La Celle-sur-Morin",
+        "code_insee":  "77063"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Cély",
+        "code_insee":  "77065"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Cerneux",
+        "code_insee":  "77066"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Cesson",
+        "code_insee":  "77067"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Cessoy-en-Montois",
+        "code_insee":  "77068"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chailly-en-Bière",
+        "code_insee":  "77069"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chailly-en-Brie",
+        "code_insee":  "77070"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chaintreaux",
+        "code_insee":  "77071"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chalautre-la-Grande",
+        "code_insee":  "77072"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chalautre-la-Petite",
+        "code_insee":  "77073"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chalifert",
+        "code_insee":  "77075"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chalmaison",
+        "code_insee":  "77076"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chambry",
+        "code_insee":  "77077"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chamigny",
+        "code_insee":  "77078"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Champagne-sur-Seine",
+        "code_insee":  "77079"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Champcenest",
+        "code_insee":  "77080"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Champdeuil",
+        "code_insee":  "77081"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Champeaux",
+        "code_insee":  "77082"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Champs-sur-Marne",
+        "code_insee":  "77083"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Changis-sur-Marne",
+        "code_insee":  "77084"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chanteloup-en-Brie",
+        "code_insee":  "77085"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "La Chapelle-Gauthier",
+        "code_insee":  "77086"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "La Chapelle-Iger",
+        "code_insee":  "77087"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "La Chapelle-la-Reine",
+        "code_insee":  "77088"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "La Chapelle-Rablais",
+        "code_insee":  "77089"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "La Chapelle-Saint-Sulpice",
+        "code_insee":  "77090"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Les Chapelles-Bourbon",
+        "code_insee":  "77091"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "La Chapelle-Moutils",
+        "code_insee":  "77093"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Charmentray",
+        "code_insee":  "77094"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Charny",
+        "code_insee":  "77095"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chartrettes",
+        "code_insee":  "77096"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chartronges",
+        "code_insee":  "77097"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Châteaubleau",
+        "code_insee":  "77098"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Château-Landon",
+        "code_insee":  "77099"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Le Châtelet-en-Brie",
+        "code_insee":  "77100"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Châtenay-sur-Seine",
+        "code_insee":  "77101"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Châtenoy",
+        "code_insee":  "77102"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Châtillon-la-Borde",
+        "code_insee":  "77103"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Châtres",
+        "code_insee":  "77104"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chauffry",
+        "code_insee":  "77106"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chaumes-en-Brie",
+        "code_insee":  "77107"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chelles",
+        "code_insee":  "77108"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chenoise-Cucharmoy",
+        "code_insee":  "77109"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chenou",
+        "code_insee":  "77110"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chessy",
+        "code_insee":  "77111"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chevrainvilliers",
+        "code_insee":  "77112"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chevru",
+        "code_insee":  "77113"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chevry-Cossigny",
+        "code_insee":  "77114"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chevry-en-Sereine",
+        "code_insee":  "77115"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Choisy-en-Brie",
+        "code_insee":  "77116"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Citry",
+        "code_insee":  "77117"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Claye-Souilly",
+        "code_insee":  "77118"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Clos-Fontaine",
+        "code_insee":  "77119"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Cocherel",
+        "code_insee":  "77120"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Collégien",
+        "code_insee":  "77121"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Combs-la-Ville",
+        "code_insee":  "77122"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Compans",
+        "code_insee":  "77123"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Conches-sur-Gondoire",
+        "code_insee":  "77124"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Condé-Sainte-Libiaire",
+        "code_insee":  "77125"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Congis-sur-Thérouanne",
+        "code_insee":  "77126"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Coubert",
+        "code_insee":  "77127"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Couilly-Pont-aux-Dames",
+        "code_insee":  "77128"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Coulombs-en-Valois",
+        "code_insee":  "77129"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Coulommes",
+        "code_insee":  "77130"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Coulommiers",
+        "code_insee":  "77131"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Coupvray",
+        "code_insee":  "77132"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Courcelles-en-Bassée",
+        "code_insee":  "77133"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Courchamp",
+        "code_insee":  "77134"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Courpalay",
+        "code_insee":  "77135"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Courquetaine",
+        "code_insee":  "77136"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Courtacon",
+        "code_insee":  "77137"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Courtomer",
+        "code_insee":  "77138"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Courtry",
+        "code_insee":  "77139"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Coutençon",
+        "code_insee":  "77140"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Coutevroult",
+        "code_insee":  "77141"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Crécy-la-Chapelle",
+        "code_insee":  "77142"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Crégy-lès-Meaux",
+        "code_insee":  "77143"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Crèvecœur-en-Brie",
+        "code_insee":  "77144"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Crisenoy",
+        "code_insee":  "77145"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Croissy-Beaubourg",
+        "code_insee":  "77146"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "La Croix-en-Brie",
+        "code_insee":  "77147"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Crouy-sur-Ourcq",
+        "code_insee":  "77148"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Cuisy",
+        "code_insee":  "77150"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Dagny",
+        "code_insee":  "77151"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Dammarie-les-Lys",
+        "code_insee":  "77152"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Dammartin-en-Goële",
+        "code_insee":  "77153"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Dammartin-sur-Tigeaux",
+        "code_insee":  "77154"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Dampmart",
+        "code_insee":  "77155"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Darvault",
+        "code_insee":  "77156"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Dhuisy",
+        "code_insee":  "77157"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Diant",
+        "code_insee":  "77158"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Donnemarie-Dontilly",
+        "code_insee":  "77159"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Dormelles",
+        "code_insee":  "77161"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Doue",
+        "code_insee":  "77162"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Douy-la-Ramée",
+        "code_insee":  "77163"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Échouboulains",
+        "code_insee":  "77164"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Les Écrennes",
+        "code_insee":  "77165"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Égligny",
+        "code_insee":  "77167"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Égreville",
+        "code_insee":  "77168"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Émerainville",
+        "code_insee":  "77169"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Esbly",
+        "code_insee":  "77171"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Esmans",
+        "code_insee":  "77172"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Étrépilly",
+        "code_insee":  "77173"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Everly",
+        "code_insee":  "77174"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Évry-Grégy-sur-Yerre",
+        "code_insee":  "77175"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Faremoutiers",
+        "code_insee":  "77176"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Favières",
+        "code_insee":  "77177"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Faÿ-lès-Nemours",
+        "code_insee":  "77178"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Féricy",
+        "code_insee":  "77179"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Férolles-Attilly",
+        "code_insee":  "77180"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Ferrières-en-Brie",
+        "code_insee":  "77181"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "La Ferté-Gaucher",
+        "code_insee":  "77182"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "La Ferté-sous-Jouarre",
+        "code_insee":  "77183"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Flagy",
+        "code_insee":  "77184"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Fleury-en-Bière",
+        "code_insee":  "77185"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Fontainebleau",
+        "code_insee":  "77186"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Fontaine-Fourches",
+        "code_insee":  "77187"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Fontaine-le-Port",
+        "code_insee":  "77188"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Fontains",
+        "code_insee":  "77190"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Fontenailles",
+        "code_insee":  "77191"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Fontenay-Trésigny",
+        "code_insee":  "77192"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Forfry",
+        "code_insee":  "77193"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Forges",
+        "code_insee":  "77194"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Fouju",
+        "code_insee":  "77195"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Fresnes-sur-Marne",
+        "code_insee":  "77196"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Frétoy",
+        "code_insee":  "77197"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Fromont",
+        "code_insee":  "77198"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Fublaines",
+        "code_insee":  "77199"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Garentreville",
+        "code_insee":  "77200"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Gastins",
+        "code_insee":  "77201"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "La Genevraye",
+        "code_insee":  "77202"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Germigny-l\u0027Évêque",
+        "code_insee":  "77203"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Germigny-sous-Coulombs",
+        "code_insee":  "77204"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Gesvres-le-Chapitre",
+        "code_insee":  "77205"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Giremoutiers",
+        "code_insee":  "77206"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Gironville",
+        "code_insee":  "77207"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Gouaix",
+        "code_insee":  "77208"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Gouvernes",
+        "code_insee":  "77209"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "La Grande-Paroisse",
+        "code_insee":  "77210"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Grandpuits-Bailly-Carrois",
+        "code_insee":  "77211"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Gravon",
+        "code_insee":  "77212"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Gressy",
+        "code_insee":  "77214"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Gretz-Armainvilliers",
+        "code_insee":  "77215"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Grez-sur-Loing",
+        "code_insee":  "77216"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Grisy-Suisnes",
+        "code_insee":  "77217"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Grisy-sur-Seine",
+        "code_insee":  "77218"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Guérard",
+        "code_insee":  "77219"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Guercheville",
+        "code_insee":  "77220"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Guermantes",
+        "code_insee":  "77221"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Guignes",
+        "code_insee":  "77222"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Gurcy-le-Châtel",
+        "code_insee":  "77223"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Hautefeuille",
+        "code_insee":  "77224"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "La Haute-Maison",
+        "code_insee":  "77225"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Héricy",
+        "code_insee":  "77226"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Hermé",
+        "code_insee":  "77227"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Hondevilliers",
+        "code_insee":  "77228"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "La Houssaye-en-Brie",
+        "code_insee":  "77229"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Ichy",
+        "code_insee":  "77230"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Isles-les-Meldeuses",
+        "code_insee":  "77231"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Isles-lès-Villenoy",
+        "code_insee":  "77232"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Iverny",
+        "code_insee":  "77233"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Jablines",
+        "code_insee":  "77234"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Jaignes",
+        "code_insee":  "77235"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Jaulnes",
+        "code_insee":  "77236"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Jossigny",
+        "code_insee":  "77237"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Jouarre",
+        "code_insee":  "77238"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Jouy-le-Châtel",
+        "code_insee":  "77239"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Jouy-sur-Morin",
+        "code_insee":  "77240"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Juilly",
+        "code_insee":  "77241"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Jutigny",
+        "code_insee":  "77242"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Lagny-sur-Marne",
+        "code_insee":  "77243"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Larchant",
+        "code_insee":  "77244"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Laval-en-Brie",
+        "code_insee":  "77245"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Léchelle",
+        "code_insee":  "77246"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Lescherolles",
+        "code_insee":  "77247"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Lesches",
+        "code_insee":  "77248"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Lésigny",
+        "code_insee":  "77249"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Leudon-en-Brie",
+        "code_insee":  "77250"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Lieusaint",
+        "code_insee":  "77251"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Limoges-Fourches",
+        "code_insee":  "77252"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Lissy",
+        "code_insee":  "77253"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Liverdy-en-Brie",
+        "code_insee":  "77254"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Livry-sur-Seine",
+        "code_insee":  "77255"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Lizines",
+        "code_insee":  "77256"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Lizy-sur-Ourcq",
+        "code_insee":  "77257"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Lognes",
+        "code_insee":  "77258"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Longperrier",
+        "code_insee":  "77259"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Longueville",
+        "code_insee":  "77260"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Lorrez-le-Bocage-Préaux",
+        "code_insee":  "77261"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Louan-Villegruis-Fontaine",
+        "code_insee":  "77262"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Luisetaines",
+        "code_insee":  "77263"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Lumigny-Nesles-Ormeaux",
+        "code_insee":  "77264"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Luzancy",
+        "code_insee":  "77265"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Machault",
+        "code_insee":  "77266"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "La Madeleine-sur-Loing",
+        "code_insee":  "77267"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Magny-le-Hongre",
+        "code_insee":  "77268"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Maincy",
+        "code_insee":  "77269"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Maisoncelles-en-Brie",
+        "code_insee":  "77270"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Maisoncelles-en-Gâtinais",
+        "code_insee":  "77271"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Maison-Rouge",
+        "code_insee":  "77272"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Marchémoret",
+        "code_insee":  "77273"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Marcilly",
+        "code_insee":  "77274"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Les Marêts",
+        "code_insee":  "77275"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Mareuil-lès-Meaux",
+        "code_insee":  "77276"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Marles-en-Brie",
+        "code_insee":  "77277"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Marolles-en-Brie",
+        "code_insee":  "77278"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Marolles-sur-Seine",
+        "code_insee":  "77279"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Mary-sur-Marne",
+        "code_insee":  "77280"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Mauperthuis",
+        "code_insee":  "77281"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Mauregard",
+        "code_insee":  "77282"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "May-en-Multien",
+        "code_insee":  "77283"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Meaux",
+        "code_insee":  "77284"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Le Mée-sur-Seine",
+        "code_insee":  "77285"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Meigneux",
+        "code_insee":  "77286"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Meilleray",
+        "code_insee":  "77287"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Melun",
+        "code_insee":  "77288"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Melz-sur-Seine",
+        "code_insee":  "77289"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Méry-sur-Marne",
+        "code_insee":  "77290"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Le Mesnil-Amelot",
+        "code_insee":  "77291"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Messy",
+        "code_insee":  "77292"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Misy-sur-Yonne",
+        "code_insee":  "77293"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Mitry-Mory",
+        "code_insee":  "77294"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Moisenay",
+        "code_insee":  "77295"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Moissy-Cramayel",
+        "code_insee":  "77296"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Mondreville",
+        "code_insee":  "77297"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Mons-en-Montois",
+        "code_insee":  "77298"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Montceaux-lès-Meaux",
+        "code_insee":  "77300"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Montceaux-lès-Provins",
+        "code_insee":  "77301"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Moncourt-Fromonville",
+        "code_insee":  "77302"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Montdauphin",
+        "code_insee":  "77303"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Montenils",
+        "code_insee":  "77304"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Montereau-Fault-Yonne",
+        "code_insee":  "77305"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Montereau-sur-le-Jard",
+        "code_insee":  "77306"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Montévrain",
+        "code_insee":  "77307"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Montgé-en-Goële",
+        "code_insee":  "77308"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Monthyon",
+        "code_insee":  "77309"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Montigny-le-Guesdier",
+        "code_insee":  "77310"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Montigny-Lencoup",
+        "code_insee":  "77311"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Montigny-sur-Loing",
+        "code_insee":  "77312"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Montmachoux",
+        "code_insee":  "77313"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Montolivet",
+        "code_insee":  "77314"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Montry",
+        "code_insee":  "77315"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Moret-Loing-et-Orvanne",
+        "code_insee":  "77316"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Mormant",
+        "code_insee":  "77317"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Mortcerf",
+        "code_insee":  "77318"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Mortery",
+        "code_insee":  "77319"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Mouroux",
+        "code_insee":  "77320"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Mousseaux-lès-Bray",
+        "code_insee":  "77321"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Moussy-le-Neuf",
+        "code_insee":  "77322"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Moussy-le-Vieux",
+        "code_insee":  "77323"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Mouy-sur-Seine",
+        "code_insee":  "77325"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Nandy",
+        "code_insee":  "77326"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Nangis",
+        "code_insee":  "77327"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Nanteau-sur-Essonne",
+        "code_insee":  "77328"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Nanteau-sur-Lunain",
+        "code_insee":  "77329"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Nanteuil-lès-Meaux",
+        "code_insee":  "77330"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Nanteuil-sur-Marne",
+        "code_insee":  "77331"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Nantouillet",
+        "code_insee":  "77332"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Nemours",
+        "code_insee":  "77333"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Chauconin-Neufmontiers",
+        "code_insee":  "77335"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Neufmoutiers-en-Brie",
+        "code_insee":  "77336"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Noisiel",
+        "code_insee":  "77337"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Noisy-Rudignon",
+        "code_insee":  "77338"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Noisy-sur-École",
+        "code_insee":  "77339"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Nonville",
+        "code_insee":  "77340"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Noyen-sur-Seine",
+        "code_insee":  "77341"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Obsonville",
+        "code_insee":  "77342"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Ocquerre",
+        "code_insee":  "77343"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Oissery",
+        "code_insee":  "77344"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Orly-sur-Morin",
+        "code_insee":  "77345"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Les Ormes-sur-Voulzie",
+        "code_insee":  "77347"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Ormesson",
+        "code_insee":  "77348"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Othis",
+        "code_insee":  "77349"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Ozoir-la-Ferrière",
+        "code_insee":  "77350"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Ozouer-le-Voulgis",
+        "code_insee":  "77352"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Paley",
+        "code_insee":  "77353"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Pamfou",
+        "code_insee":  "77354"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Paroy",
+        "code_insee":  "77355"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Passy-sur-Seine",
+        "code_insee":  "77356"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Pécy",
+        "code_insee":  "77357"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Penchard",
+        "code_insee":  "77358"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Perthes",
+        "code_insee":  "77359"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Pézarches",
+        "code_insee":  "77360"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Pierre-Levée",
+        "code_insee":  "77361"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Le Pin",
+        "code_insee":  "77363"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Le Plessis-aux-Bois",
+        "code_insee":  "77364"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Le Plessis-Feu-Aussoux",
+        "code_insee":  "77365"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Le Plessis-l\u0027Évêque",
+        "code_insee":  "77366"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Le Plessis-Placy",
+        "code_insee":  "77367"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Poigny",
+        "code_insee":  "77368"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Poincy",
+        "code_insee":  "77369"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Poligny",
+        "code_insee":  "77370"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Pommeuse",
+        "code_insee":  "77371"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Pomponne",
+        "code_insee":  "77372"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Pontault-Combault",
+        "code_insee":  "77373"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Pontcarré",
+        "code_insee":  "77374"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Précy-sur-Marne",
+        "code_insee":  "77376"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Presles-en-Brie",
+        "code_insee":  "77377"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Pringy",
+        "code_insee":  "77378"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Provins",
+        "code_insee":  "77379"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Puisieux",
+        "code_insee":  "77380"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Quiers",
+        "code_insee":  "77381"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Quincy-Voisins",
+        "code_insee":  "77382"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Rampillon",
+        "code_insee":  "77383"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Réau",
+        "code_insee":  "77384"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Rebais",
+        "code_insee":  "77385"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Recloses",
+        "code_insee":  "77386"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Remauville",
+        "code_insee":  "77387"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Reuil-en-Brie",
+        "code_insee":  "77388"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "La Rochette",
+        "code_insee":  "77389"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Roissy-en-Brie",
+        "code_insee":  "77390"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Rouilly",
+        "code_insee":  "77391"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Rouvres",
+        "code_insee":  "77392"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Rozay-en-Brie",
+        "code_insee":  "77393"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Rubelles",
+        "code_insee":  "77394"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Rumont",
+        "code_insee":  "77395"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Rupéreux",
+        "code_insee":  "77396"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saâcy-sur-Marne",
+        "code_insee":  "77397"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Sablonnières",
+        "code_insee":  "77398"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Augustin",
+        "code_insee":  "77400"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Sainte-Aulde",
+        "code_insee":  "77401"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Barthélemy",
+        "code_insee":  "77402"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Brice",
+        "code_insee":  "77403"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Sainte-Colombe",
+        "code_insee":  "77404"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Cyr-sur-Morin",
+        "code_insee":  "77405"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Denis-lès-Rebais",
+        "code_insee":  "77406"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Fargeau-Ponthierry",
+        "code_insee":  "77407"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Fiacre",
+        "code_insee":  "77408"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Germain-Laval",
+        "code_insee":  "77409"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Germain-Laxis",
+        "code_insee":  "77410"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Germain-sous-Doue",
+        "code_insee":  "77411"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Germain-sur-École",
+        "code_insee":  "77412"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Germain-sur-Morin",
+        "code_insee":  "77413"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Hilliers",
+        "code_insee":  "77414"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Jean-les-Deux-Jumeaux",
+        "code_insee":  "77415"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Just-en-Brie",
+        "code_insee":  "77416"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Léger",
+        "code_insee":  "77417"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Loup-de-Naud",
+        "code_insee":  "77418"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Mammès",
+        "code_insee":  "77419"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Mard",
+        "code_insee":  "77420"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Mars-Vieux-Maisons",
+        "code_insee":  "77421"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Martin-des-Champs",
+        "code_insee":  "77423"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Martin-du-Boschet",
+        "code_insee":  "77424"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Martin-en-Bière",
+        "code_insee":  "77425"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Méry",
+        "code_insee":  "77426"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Mesmes",
+        "code_insee":  "77427"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Ouen-en-Brie",
+        "code_insee":  "77428"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Ouen-sur-Morin",
+        "code_insee":  "77429"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Pathus",
+        "code_insee":  "77430"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Pierre-lès-Nemours",
+        "code_insee":  "77431"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Rémy-de-la-Vanne",
+        "code_insee":  "77432"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Beautheil-Saints",
+        "code_insee":  "77433"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Sauveur-lès-Bray",
+        "code_insee":  "77434"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Sauveur-sur-École",
+        "code_insee":  "77435"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Siméon",
+        "code_insee":  "77436"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Soupplets",
+        "code_insee":  "77437"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Saint-Thibault-des-Vignes",
+        "code_insee":  "77438"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Salins",
+        "code_insee":  "77439"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Sammeron",
+        "code_insee":  "77440"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Samois-sur-Seine",
+        "code_insee":  "77441"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Samoreau",
+        "code_insee":  "77442"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Sancy",
+        "code_insee":  "77443"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Sancy-lès-Provins",
+        "code_insee":  "77444"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Savigny-le-Temple",
+        "code_insee":  "77445"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Savins",
+        "code_insee":  "77446"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Seine-Port",
+        "code_insee":  "77447"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Sept-Sorts",
+        "code_insee":  "77448"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Serris",
+        "code_insee":  "77449"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Servon",
+        "code_insee":  "77450"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Signy-Signets",
+        "code_insee":  "77451"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Sigy",
+        "code_insee":  "77452"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Sivry-Courtry",
+        "code_insee":  "77453"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Sognolles-en-Montois",
+        "code_insee":  "77454"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Soignolles-en-Brie",
+        "code_insee":  "77455"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Soisy-Bouy",
+        "code_insee":  "77456"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Solers",
+        "code_insee":  "77457"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Souppes-sur-Loing",
+        "code_insee":  "77458"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Sourdun",
+        "code_insee":  "77459"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Tancrou",
+        "code_insee":  "77460"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Thénisy",
+        "code_insee":  "77461"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Thieux",
+        "code_insee":  "77462"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Thomery",
+        "code_insee":  "77463"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Thorigny-sur-Marne",
+        "code_insee":  "77464"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Thoury-Férottes",
+        "code_insee":  "77465"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Tigeaux",
+        "code_insee":  "77466"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "La Tombe",
+        "code_insee":  "77467"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Torcy",
+        "code_insee":  "77468"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Touquin",
+        "code_insee":  "77469"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Tournan-en-Brie",
+        "code_insee":  "77470"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Tousson",
+        "code_insee":  "77471"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "La Trétoire",
+        "code_insee":  "77472"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Treuzy-Levelay",
+        "code_insee":  "77473"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Trilbardou",
+        "code_insee":  "77474"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Trilport",
+        "code_insee":  "77475"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Trocy-en-Multien",
+        "code_insee":  "77476"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Ury",
+        "code_insee":  "77477"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Ussy-sur-Marne",
+        "code_insee":  "77478"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Vaires-sur-Marne",
+        "code_insee":  "77479"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Valence-en-Brie",
+        "code_insee":  "77480"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Vanvillé",
+        "code_insee":  "77481"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Varennes-sur-Seine",
+        "code_insee":  "77482"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Varreddes",
+        "code_insee":  "77483"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Vaucourtois",
+        "code_insee":  "77484"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Le Vaudoué",
+        "code_insee":  "77485"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Vaudoy-en-Brie",
+        "code_insee":  "77486"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Vaux-le-Pénil",
+        "code_insee":  "77487"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Vaux-sur-Lunain",
+        "code_insee":  "77489"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Vendrest",
+        "code_insee":  "77490"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Verdelot",
+        "code_insee":  "77492"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Verneuil-l\u0027Étang",
+        "code_insee":  "77493"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Vernou-la-Celle-sur-Seine",
+        "code_insee":  "77494"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Vert-Saint-Denis",
+        "code_insee":  "77495"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Vieux-Champagne",
+        "code_insee":  "77496"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Vignely",
+        "code_insee":  "77498"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villebéon",
+        "code_insee":  "77500"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villecerf",
+        "code_insee":  "77501"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villemaréchal",
+        "code_insee":  "77504"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villemareuil",
+        "code_insee":  "77505"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villemer",
+        "code_insee":  "77506"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villenauxe-la-Petite",
+        "code_insee":  "77507"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villeneuve-le-Comte",
+        "code_insee":  "77508"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villeneuve-les-Bordes",
+        "code_insee":  "77509"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villeneuve-Saint-Denis",
+        "code_insee":  "77510"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villeneuve-sous-Dammartin",
+        "code_insee":  "77511"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villeneuve-sur-Bellot",
+        "code_insee":  "77512"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villenoy",
+        "code_insee":  "77513"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villeparisis",
+        "code_insee":  "77514"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villeroy",
+        "code_insee":  "77515"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Ville-Saint-Jacques",
+        "code_insee":  "77516"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villevaudé",
+        "code_insee":  "77517"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villiers-en-Bière",
+        "code_insee":  "77518"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villiers-Saint-Georges",
+        "code_insee":  "77519"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villiers-sous-Grez",
+        "code_insee":  "77520"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villiers-sur-Morin",
+        "code_insee":  "77521"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villiers-sur-Seine",
+        "code_insee":  "77522"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Villuis",
+        "code_insee":  "77523"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Vimpelles",
+        "code_insee":  "77524"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Vinantes",
+        "code_insee":  "77525"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Vincy-Manœuvre",
+        "code_insee":  "77526"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Voinsles",
+        "code_insee":  "77527"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Voisenon",
+        "code_insee":  "77528"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Voulangis",
+        "code_insee":  "77529"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Voulton",
+        "code_insee":  "77530"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Voulx",
+        "code_insee":  "77531"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Vulaines-lès-Provins",
+        "code_insee":  "77532"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Vulaines-sur-Seine",
+        "code_insee":  "77533"
+    },
+    {
+        "departement_code":  "77",
+        "nom":  "Yèbles",
+        "code_insee":  "77534"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Ablis",
+        "code_insee":  "78003"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Achères",
+        "code_insee":  "78005"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Adainville",
+        "code_insee":  "78006"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Aigremont",
+        "code_insee":  "78007"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Allainville",
+        "code_insee":  "78009"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Les Alluets-le-Roi",
+        "code_insee":  "78010"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Andelu",
+        "code_insee":  "78013"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Andrésy",
+        "code_insee":  "78015"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Arnouville-lès-Mantes",
+        "code_insee":  "78020"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Aubergenville",
+        "code_insee":  "78029"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Auffargis",
+        "code_insee":  "78030"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Auffreville-Brasseuil",
+        "code_insee":  "78031"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Aulnay-sur-Mauldre",
+        "code_insee":  "78033"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Auteuil",
+        "code_insee":  "78034"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Autouillet",
+        "code_insee":  "78036"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Bailly",
+        "code_insee":  "78043"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Bazainville",
+        "code_insee":  "78048"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Bazemont",
+        "code_insee":  "78049"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Bazoches-sur-Guyonne",
+        "code_insee":  "78050"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Béhoust",
+        "code_insee":  "78053"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Bennecourt",
+        "code_insee":  "78057"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Beynes",
+        "code_insee":  "78062"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Blaru",
+        "code_insee":  "78068"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Boinville-en-Mantois",
+        "code_insee":  "78070"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Boinville-le-Gaillard",
+        "code_insee":  "78071"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Boinvilliers",
+        "code_insee":  "78072"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Bois-d\u0027Arcy",
+        "code_insee":  "78073"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Boissets",
+        "code_insee":  "78076"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "La Boissière-École",
+        "code_insee":  "78077"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Boissy-Mauvoisin",
+        "code_insee":  "78082"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Boissy-sans-Avoir",
+        "code_insee":  "78084"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Bonnelles",
+        "code_insee":  "78087"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Bonnières-sur-Seine",
+        "code_insee":  "78089"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Bouafle",
+        "code_insee":  "78090"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Bougival",
+        "code_insee":  "78092"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Bourdonné",
+        "code_insee":  "78096"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Breuil-Bois-Robert",
+        "code_insee":  "78104"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Bréval",
+        "code_insee":  "78107"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Les Bréviaires",
+        "code_insee":  "78108"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Brueil-en-Vexin",
+        "code_insee":  "78113"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Buc",
+        "code_insee":  "78117"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Buchelay",
+        "code_insee":  "78118"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Bullion",
+        "code_insee":  "78120"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Carrières-sous-Poissy",
+        "code_insee":  "78123"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Carrières-sur-Seine",
+        "code_insee":  "78124"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "La Celle-les-Bordes",
+        "code_insee":  "78125"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "La Celle-Saint-Cloud",
+        "code_insee":  "78126"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Cernay-la-Ville",
+        "code_insee":  "78128"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Chambourcy",
+        "code_insee":  "78133"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Chanteloup-les-Vignes",
+        "code_insee":  "78138"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Chapet",
+        "code_insee":  "78140"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Châteaufort",
+        "code_insee":  "78143"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Chatou",
+        "code_insee":  "78146"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Chaufour-lès-Bonnières",
+        "code_insee":  "78147"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Chavenay",
+        "code_insee":  "78152"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Le Chesnay-Rocquencourt",
+        "code_insee":  "78158"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Chevreuse",
+        "code_insee":  "78160"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Choisel",
+        "code_insee":  "78162"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Civry-la-Forêt",
+        "code_insee":  "78163"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Clairefontaine-en-Yvelines",
+        "code_insee":  "78164"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Les Clayes-sous-Bois",
+        "code_insee":  "78165"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Coignières",
+        "code_insee":  "78168"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Condé-sur-Vesgre",
+        "code_insee":  "78171"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Conflans-Sainte-Honorine",
+        "code_insee":  "78172"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Courgent",
+        "code_insee":  "78185"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Cravent",
+        "code_insee":  "78188"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Crespières",
+        "code_insee":  "78189"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Croissy-sur-Seine",
+        "code_insee":  "78190"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Dammartin-en-Serve",
+        "code_insee":  "78192"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Dampierre-en-Yvelines",
+        "code_insee":  "78193"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Dannemarie",
+        "code_insee":  "78194"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Davron",
+        "code_insee":  "78196"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Drocourt",
+        "code_insee":  "78202"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Ecquevilly",
+        "code_insee":  "78206"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Élancourt",
+        "code_insee":  "78208"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Émancé",
+        "code_insee":  "78209"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Épône",
+        "code_insee":  "78217"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Les Essarts-le-Roi",
+        "code_insee":  "78220"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "L\u0027Étang-la-Ville",
+        "code_insee":  "78224"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Évecquemont",
+        "code_insee":  "78227"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "La Falaise",
+        "code_insee":  "78230"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Favrieux",
+        "code_insee":  "78231"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Feucherolles",
+        "code_insee":  "78233"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Flacourt",
+        "code_insee":  "78234"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Flexanville",
+        "code_insee":  "78236"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Flins-Neuve-Église",
+        "code_insee":  "78237"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Flins-sur-Seine",
+        "code_insee":  "78238"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Follainville-Dennemont",
+        "code_insee":  "78239"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Fontenay-le-Fleury",
+        "code_insee":  "78242"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Fontenay-Mauvoisin",
+        "code_insee":  "78245"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Fontenay-Saint-Père",
+        "code_insee":  "78246"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Freneuse",
+        "code_insee":  "78255"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Gaillon-sur-Montcient",
+        "code_insee":  "78261"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Galluis",
+        "code_insee":  "78262"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Gambais",
+        "code_insee":  "78263"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Gambaiseuil",
+        "code_insee":  "78264"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Garancières",
+        "code_insee":  "78265"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Gargenville",
+        "code_insee":  "78267"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Gazeran",
+        "code_insee":  "78269"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Gommecourt",
+        "code_insee":  "78276"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Goupillières",
+        "code_insee":  "78278"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Goussonville",
+        "code_insee":  "78281"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Grandchamp",
+        "code_insee":  "78283"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Gressey",
+        "code_insee":  "78285"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Grosrouvre",
+        "code_insee":  "78289"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Guernes",
+        "code_insee":  "78290"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Guerville",
+        "code_insee":  "78291"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Guitrancourt",
+        "code_insee":  "78296"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Guyancourt",
+        "code_insee":  "78297"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Hardricourt",
+        "code_insee":  "78299"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Hargeville",
+        "code_insee":  "78300"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "La Hauteville",
+        "code_insee":  "78302"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Herbeville",
+        "code_insee":  "78305"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Hermeray",
+        "code_insee":  "78307"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Houdan",
+        "code_insee":  "78310"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Houilles",
+        "code_insee":  "78311"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Issou",
+        "code_insee":  "78314"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Jambville",
+        "code_insee":  "78317"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Notre-Dame-de-la-Mer",
+        "code_insee":  "78320"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Jouars-Pontchartrain",
+        "code_insee":  "78321"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Jouy-en-Josas",
+        "code_insee":  "78322"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Jouy-Mauvoisin",
+        "code_insee":  "78324"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Jumeauville",
+        "code_insee":  "78325"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Juziers",
+        "code_insee":  "78327"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Lainville-en-Vexin",
+        "code_insee":  "78329"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Lévis-Saint-Nom",
+        "code_insee":  "78334"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Limay",
+        "code_insee":  "78335"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Limetz-Villez",
+        "code_insee":  "78337"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Les Loges-en-Josas",
+        "code_insee":  "78343"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Lommoye",
+        "code_insee":  "78344"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Longnes",
+        "code_insee":  "78346"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Longvilliers",
+        "code_insee":  "78349"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Louveciennes",
+        "code_insee":  "78350"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Magnanville",
+        "code_insee":  "78354"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Magny-les-Hameaux",
+        "code_insee":  "78356"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Maisons-Laffitte",
+        "code_insee":  "78358"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Mantes-la-Jolie",
+        "code_insee":  "78361"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Mantes-la-Ville",
+        "code_insee":  "78362"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Marcq",
+        "code_insee":  "78364"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Mareil-le-Guyon",
+        "code_insee":  "78366"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Mareil-Marly",
+        "code_insee":  "78367"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Mareil-sur-Mauldre",
+        "code_insee":  "78368"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Marly-le-Roi",
+        "code_insee":  "78372"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Maule",
+        "code_insee":  "78380"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Maulette",
+        "code_insee":  "78381"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Maurecourt",
+        "code_insee":  "78382"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Maurepas",
+        "code_insee":  "78383"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Médan",
+        "code_insee":  "78384"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Ménerville",
+        "code_insee":  "78385"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Méré",
+        "code_insee":  "78389"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Méricourt",
+        "code_insee":  "78391"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Le Mesnil-le-Roi",
+        "code_insee":  "78396"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Le Mesnil-Saint-Denis",
+        "code_insee":  "78397"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Les Mesnuls",
+        "code_insee":  "78398"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Meulan-en-Yvelines",
+        "code_insee":  "78401"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Mézières-sur-Seine",
+        "code_insee":  "78402"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Mézy-sur-Seine",
+        "code_insee":  "78403"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Millemont",
+        "code_insee":  "78404"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Milon-la-Chapelle",
+        "code_insee":  "78406"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Mittainville",
+        "code_insee":  "78407"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Moisson",
+        "code_insee":  "78410"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Mondreville",
+        "code_insee":  "78413"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Montainville",
+        "code_insee":  "78415"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Montalet-le-Bois",
+        "code_insee":  "78416"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Montchauvet",
+        "code_insee":  "78417"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Montesson",
+        "code_insee":  "78418"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Montfort-l\u0027Amaury",
+        "code_insee":  "78420"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Montigny-le-Bretonneux",
+        "code_insee":  "78423"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Morainvilliers",
+        "code_insee":  "78431"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Mousseaux-sur-Seine",
+        "code_insee":  "78437"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Mulcent",
+        "code_insee":  "78439"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Les Mureaux",
+        "code_insee":  "78440"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Neauphle-le-Château",
+        "code_insee":  "78442"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Neauphle-le-Vieux",
+        "code_insee":  "78443"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Neauphlette",
+        "code_insee":  "78444"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Nézel",
+        "code_insee":  "78451"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Noisy-le-Roi",
+        "code_insee":  "78455"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Oinville-sur-Montcient",
+        "code_insee":  "78460"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Orcemont",
+        "code_insee":  "78464"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Orgerus",
+        "code_insee":  "78465"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Orgeval",
+        "code_insee":  "78466"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Orphin",
+        "code_insee":  "78470"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Orsonville",
+        "code_insee":  "78472"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Orvilliers",
+        "code_insee":  "78474"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Osmoy",
+        "code_insee":  "78475"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Paray-Douaville",
+        "code_insee":  "78478"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Le Pecq",
+        "code_insee":  "78481"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Perdreauville",
+        "code_insee":  "78484"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Le Perray-en-Yvelines",
+        "code_insee":  "78486"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Plaisir",
+        "code_insee":  "78490"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Poigny-la-Forêt",
+        "code_insee":  "78497"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Poissy",
+        "code_insee":  "78498"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Ponthévrard",
+        "code_insee":  "78499"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Porcheville",
+        "code_insee":  "78501"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Le Port-Marly",
+        "code_insee":  "78502"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Prunay-le-Temple",
+        "code_insee":  "78505"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Prunay-en-Yvelines",
+        "code_insee":  "78506"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "La Queue-les-Yvelines",
+        "code_insee":  "78513"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Raizeux",
+        "code_insee":  "78516"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Rambouillet",
+        "code_insee":  "78517"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Rennemoulin",
+        "code_insee":  "78518"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Richebourg",
+        "code_insee":  "78520"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Rochefort-en-Yvelines",
+        "code_insee":  "78522"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Rolleboise",
+        "code_insee":  "78528"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Rosay",
+        "code_insee":  "78530"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Rosny-sur-Seine",
+        "code_insee":  "78531"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Sailly",
+        "code_insee":  "78536"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Saint-Arnoult-en-Yvelines",
+        "code_insee":  "78537"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Saint-Cyr-l\u0027École",
+        "code_insee":  "78545"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Saint-Forget",
+        "code_insee":  "78548"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Saint-Germain-de-la-Grange",
+        "code_insee":  "78550"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Saint-Germain-en-Laye",
+        "code_insee":  "78551"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Saint-Hilarion",
+        "code_insee":  "78557"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Saint-Illiers-la-Ville",
+        "code_insee":  "78558"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Saint-Illiers-le-Bois",
+        "code_insee":  "78559"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Saint-Lambert",
+        "code_insee":  "78561"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Saint-Léger-en-Yvelines",
+        "code_insee":  "78562"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Saint-Martin-de-Bréthencourt",
+        "code_insee":  "78564"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Saint-Martin-des-Champs",
+        "code_insee":  "78565"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Saint-Martin-la-Garenne",
+        "code_insee":  "78567"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Sainte-Mesme",
+        "code_insee":  "78569"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Saint-Nom-la-Bretèche",
+        "code_insee":  "78571"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Saint-Rémy-lès-Chevreuse",
+        "code_insee":  "78575"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Saint-Rémy-l\u0027Honoré",
+        "code_insee":  "78576"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Sartrouville",
+        "code_insee":  "78586"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Saulx-Marchais",
+        "code_insee":  "78588"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Senlisse",
+        "code_insee":  "78590"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Septeuil",
+        "code_insee":  "78591"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Soindres",
+        "code_insee":  "78597"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Sonchamp",
+        "code_insee":  "78601"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Tacoignières",
+        "code_insee":  "78605"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Le Tartre-Gaudran",
+        "code_insee":  "78606"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Le Tertre-Saint-Denis",
+        "code_insee":  "78608"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Tessancourt-sur-Aubette",
+        "code_insee":  "78609"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Thiverval-Grignon",
+        "code_insee":  "78615"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Thoiry",
+        "code_insee":  "78616"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Tilly",
+        "code_insee":  "78618"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Toussus-le-Noble",
+        "code_insee":  "78620"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Trappes",
+        "code_insee":  "78621"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Le Tremblay-sur-Mauldre",
+        "code_insee":  "78623"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Triel-sur-Seine",
+        "code_insee":  "78624"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Vaux-sur-Seine",
+        "code_insee":  "78638"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Vélizy-Villacoublay",
+        "code_insee":  "78640"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Verneuil-sur-Seine",
+        "code_insee":  "78642"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Vernouillet",
+        "code_insee":  "78643"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "La Verrière",
+        "code_insee":  "78644"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Versailles",
+        "code_insee":  "78646"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Vert",
+        "code_insee":  "78647"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Le Vésinet",
+        "code_insee":  "78650"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Vicq",
+        "code_insee":  "78653"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Vieille-Église-en-Yvelines",
+        "code_insee":  "78655"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "La Villeneuve-en-Chevrie",
+        "code_insee":  "78668"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Villennes-sur-Seine",
+        "code_insee":  "78672"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Villepreux",
+        "code_insee":  "78674"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Villette",
+        "code_insee":  "78677"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Villiers-le-Mahieu",
+        "code_insee":  "78681"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Villiers-Saint-Frédéric",
+        "code_insee":  "78683"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Viroflay",
+        "code_insee":  "78686"
+    },
+    {
+        "departement_code":  "78",
+        "nom":  "Voisins-le-Bretonneux",
+        "code_insee":  "78688"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Abbéville-la-Rivière",
+        "code_insee":  "91001"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Angerville",
+        "code_insee":  "91016"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Angervilliers",
+        "code_insee":  "91017"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Arpajon",
+        "code_insee":  "91021"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Arrancourt",
+        "code_insee":  "91022"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Athis-Mons",
+        "code_insee":  "91027"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Authon-la-Plaine",
+        "code_insee":  "91035"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Auvernaux",
+        "code_insee":  "91037"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Auvers-Saint-Georges",
+        "code_insee":  "91038"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Avrainville",
+        "code_insee":  "91041"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Ballainvilliers",
+        "code_insee":  "91044"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Ballancourt-sur-Essonne",
+        "code_insee":  "91045"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Baulne",
+        "code_insee":  "91047"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Bièvres",
+        "code_insee":  "91064"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Blandy",
+        "code_insee":  "91067"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Boigneville",
+        "code_insee":  "91069"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Bois-Herpin",
+        "code_insee":  "91075"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Boissy-la-Rivière",
+        "code_insee":  "91079"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Boissy-le-Cutté",
+        "code_insee":  "91080"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Boissy-le-Sec",
+        "code_insee":  "91081"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Boissy-sous-Saint-Yon",
+        "code_insee":  "91085"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Bondoufle",
+        "code_insee":  "91086"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Boullay-les-Troux",
+        "code_insee":  "91093"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Bouray-sur-Juine",
+        "code_insee":  "91095"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Boussy-Saint-Antoine",
+        "code_insee":  "91097"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Boutervilliers",
+        "code_insee":  "91098"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Boutigny-sur-Essonne",
+        "code_insee":  "91099"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Bouville",
+        "code_insee":  "91100"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Brétigny-sur-Orge",
+        "code_insee":  "91103"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Breuillet",
+        "code_insee":  "91105"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Breux-Jouy",
+        "code_insee":  "91106"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Brières-les-Scellés",
+        "code_insee":  "91109"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Briis-sous-Forges",
+        "code_insee":  "91111"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Brouy",
+        "code_insee":  "91112"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Brunoy",
+        "code_insee":  "91114"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Bruyères-le-Châtel",
+        "code_insee":  "91115"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Buno-Bonnevaux",
+        "code_insee":  "91121"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Bures-sur-Yvette",
+        "code_insee":  "91122"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Cerny",
+        "code_insee":  "91129"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Chalo-Saint-Mars",
+        "code_insee":  "91130"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Chalou-Moulineux",
+        "code_insee":  "91131"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Chamarande",
+        "code_insee":  "91132"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Champcueil",
+        "code_insee":  "91135"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Champlan",
+        "code_insee":  "91136"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Champmotteux",
+        "code_insee":  "91137"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Chatignonville",
+        "code_insee":  "91145"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Chauffour-lès-Étréchy",
+        "code_insee":  "91148"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Cheptainville",
+        "code_insee":  "91156"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Chevannes",
+        "code_insee":  "91159"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Chilly-Mazarin",
+        "code_insee":  "91161"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Corbeil-Essonnes",
+        "code_insee":  "91174"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Corbreuse",
+        "code_insee":  "91175"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Le Coudray-Montceaux",
+        "code_insee":  "91179"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Courances",
+        "code_insee":  "91180"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Courdimanche-sur-Essonne",
+        "code_insee":  "91184"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Courson-Monteloup",
+        "code_insee":  "91186"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Crosne",
+        "code_insee":  "91191"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Dannemois",
+        "code_insee":  "91195"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "D\u0027Huison-Longueville",
+        "code_insee":  "91198"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Dourdan",
+        "code_insee":  "91200"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Draveil",
+        "code_insee":  "91201"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Écharcon",
+        "code_insee":  "91204"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Égly",
+        "code_insee":  "91207"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Épinay-sous-Sénart",
+        "code_insee":  "91215"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Épinay-sur-Orge",
+        "code_insee":  "91216"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Étampes",
+        "code_insee":  "91223"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Étiolles",
+        "code_insee":  "91225"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Étréchy",
+        "code_insee":  "91226"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Évry-Courcouronnes",
+        "code_insee":  "91228"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "La Ferté-Alais",
+        "code_insee":  "91232"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Fleury-Mérogis",
+        "code_insee":  "91235"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Fontaine-la-Rivière",
+        "code_insee":  "91240"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Fontenay-lès-Briis",
+        "code_insee":  "91243"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Fontenay-le-Vicomte",
+        "code_insee":  "91244"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "La Forêt-le-Roi",
+        "code_insee":  "91247"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "La Forêt-Sainte-Croix",
+        "code_insee":  "91248"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Forges-les-Bains",
+        "code_insee":  "91249"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Gif-sur-Yvette",
+        "code_insee":  "91272"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Gironville-sur-Essonne",
+        "code_insee":  "91273"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Gometz-la-Ville",
+        "code_insee":  "91274"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Gometz-le-Châtel",
+        "code_insee":  "91275"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Les Granges-le-Roi",
+        "code_insee":  "91284"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Grigny",
+        "code_insee":  "91286"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Guibeville",
+        "code_insee":  "91292"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Guigneville-sur-Essonne",
+        "code_insee":  "91293"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Guillerval",
+        "code_insee":  "91294"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Igny",
+        "code_insee":  "91312"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Itteville",
+        "code_insee":  "91315"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Janville-sur-Juine",
+        "code_insee":  "91318"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Janvry",
+        "code_insee":  "91319"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Juvisy-sur-Orge",
+        "code_insee":  "91326"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Lardy",
+        "code_insee":  "91330"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Leudeville",
+        "code_insee":  "91332"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Leuville-sur-Orge",
+        "code_insee":  "91333"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Limours",
+        "code_insee":  "91338"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Linas",
+        "code_insee":  "91339"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Lisses",
+        "code_insee":  "91340"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Longjumeau",
+        "code_insee":  "91345"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Longpont-sur-Orge",
+        "code_insee":  "91347"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Maisse",
+        "code_insee":  "91359"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Marcoussis",
+        "code_insee":  "91363"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Marolles-en-Beauce",
+        "code_insee":  "91374"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Marolles-en-Hurepoix",
+        "code_insee":  "91376"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Massy",
+        "code_insee":  "91377"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Mauchamps",
+        "code_insee":  "91378"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Mennecy",
+        "code_insee":  "91386"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Le Mérévillois",
+        "code_insee":  "91390"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Mérobert",
+        "code_insee":  "91393"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Mespuits",
+        "code_insee":  "91399"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Milly-la-Forêt",
+        "code_insee":  "91405"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Moigny-sur-École",
+        "code_insee":  "91408"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Les Molières",
+        "code_insee":  "91411"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Mondeville",
+        "code_insee":  "91412"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Monnerville",
+        "code_insee":  "91414"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Montgeron",
+        "code_insee":  "91421"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Montlhéry",
+        "code_insee":  "91425"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Morangis",
+        "code_insee":  "91432"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Morigny-Champigny",
+        "code_insee":  "91433"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Morsang-sur-Orge",
+        "code_insee":  "91434"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Morsang-sur-Seine",
+        "code_insee":  "91435"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Nainville-les-Roches",
+        "code_insee":  "91441"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "La Norville",
+        "code_insee":  "91457"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Nozay",
+        "code_insee":  "91458"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Ollainville",
+        "code_insee":  "91461"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Oncy-sur-École",
+        "code_insee":  "91463"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Ormoy",
+        "code_insee":  "91468"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Ormoy-la-Rivière",
+        "code_insee":  "91469"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Orsay",
+        "code_insee":  "91471"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Orveau",
+        "code_insee":  "91473"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Palaiseau",
+        "code_insee":  "91477"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Paray-Vieille-Poste",
+        "code_insee":  "91479"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Pecqueuse",
+        "code_insee":  "91482"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Le Plessis-Pâté",
+        "code_insee":  "91494"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Plessis-Saint-Benoist",
+        "code_insee":  "91495"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Prunay-sur-Essonne",
+        "code_insee":  "91507"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Puiselet-le-Marais",
+        "code_insee":  "91508"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Pussay",
+        "code_insee":  "91511"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Quincy-sous-Sénart",
+        "code_insee":  "91514"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Richarville",
+        "code_insee":  "91519"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Ris-Orangis",
+        "code_insee":  "91521"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Roinville",
+        "code_insee":  "91525"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Roinvilliers",
+        "code_insee":  "91526"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Saclas",
+        "code_insee":  "91533"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Saclay",
+        "code_insee":  "91534"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Saint-Aubin",
+        "code_insee":  "91538"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Saint-Chéron",
+        "code_insee":  "91540"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Saint-Cyr-la-Rivière",
+        "code_insee":  "91544"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Saint-Cyr-sous-Dourdan",
+        "code_insee":  "91546"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Saint-Escobille",
+        "code_insee":  "91547"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Sainte-Geneviève-des-Bois",
+        "code_insee":  "91549"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Saint-Germain-lès-Arpajon",
+        "code_insee":  "91552"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Saint-Germain-lès-Corbeil",
+        "code_insee":  "91553"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Saint-Hilaire",
+        "code_insee":  "91556"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Saint-Jean-de-Beauregard",
+        "code_insee":  "91560"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Saint-Maurice-Montcouronne",
+        "code_insee":  "91568"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Saint-Michel-sur-Orge",
+        "code_insee":  "91570"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Saint-Pierre-du-Perray",
+        "code_insee":  "91573"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Saintry-sur-Seine",
+        "code_insee":  "91577"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Saint-Sulpice-de-Favières",
+        "code_insee":  "91578"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Saint-Vrain",
+        "code_insee":  "91579"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Saint-Yon",
+        "code_insee":  "91581"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Saulx-les-Chartreux",
+        "code_insee":  "91587"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Savigny-sur-Orge",
+        "code_insee":  "91589"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Sermaise",
+        "code_insee":  "91593"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Soisy-sur-École",
+        "code_insee":  "91599"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Soisy-sur-Seine",
+        "code_insee":  "91600"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Souzy-la-Briche",
+        "code_insee":  "91602"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Congerville-Thionville",
+        "code_insee":  "91613"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Tigery",
+        "code_insee":  "91617"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Torfou",
+        "code_insee":  "91619"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Valpuiseaux",
+        "code_insee":  "91629"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Le Val-Saint-Germain",
+        "code_insee":  "91630"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Varennes-Jarcy",
+        "code_insee":  "91631"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Vaugrigneuse",
+        "code_insee":  "91634"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Vauhallan",
+        "code_insee":  "91635"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Vayres-sur-Essonne",
+        "code_insee":  "91639"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Verrières-le-Buisson",
+        "code_insee":  "91645"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Vert-le-Grand",
+        "code_insee":  "91648"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Vert-le-Petit",
+        "code_insee":  "91649"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Videlles",
+        "code_insee":  "91654"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Vigneux-sur-Seine",
+        "code_insee":  "91657"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Villabé",
+        "code_insee":  "91659"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Villebon-sur-Yvette",
+        "code_insee":  "91661"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Villeconin",
+        "code_insee":  "91662"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "La Ville-du-Bois",
+        "code_insee":  "91665"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Villejust",
+        "code_insee":  "91666"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Villemoisson-sur-Orge",
+        "code_insee":  "91667"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Villeneuve-sur-Auvers",
+        "code_insee":  "91671"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Villiers-le-Bâcle",
+        "code_insee":  "91679"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Villiers-sur-Orge",
+        "code_insee":  "91685"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Viry-Châtillon",
+        "code_insee":  "91687"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Wissous",
+        "code_insee":  "91689"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Yerres",
+        "code_insee":  "91691"
+    },
+    {
+        "departement_code":  "91",
+        "nom":  "Les Ulis",
+        "code_insee":  "91692"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Antony",
+        "code_insee":  "92002"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Asnières-sur-Seine",
+        "code_insee":  "92004"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Bagneux",
+        "code_insee":  "92007"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Bois-Colombes",
+        "code_insee":  "92009"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Boulogne-Billancourt",
+        "code_insee":  "92012"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Bourg-la-Reine",
+        "code_insee":  "92014"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Châtenay-Malabry",
+        "code_insee":  "92019"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Châtillon",
+        "code_insee":  "92020"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Chaville",
+        "code_insee":  "92022"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Clamart",
+        "code_insee":  "92023"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Clichy",
+        "code_insee":  "92024"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Colombes",
+        "code_insee":  "92025"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Courbevoie",
+        "code_insee":  "92026"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Fontenay-aux-Roses",
+        "code_insee":  "92032"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Garches",
+        "code_insee":  "92033"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "La Garenne-Colombes",
+        "code_insee":  "92035"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Gennevilliers",
+        "code_insee":  "92036"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Issy-les-Moulineaux",
+        "code_insee":  "92040"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Levallois-Perret",
+        "code_insee":  "92044"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Malakoff",
+        "code_insee":  "92046"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Marnes-la-Coquette",
+        "code_insee":  "92047"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Meudon",
+        "code_insee":  "92048"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Montrouge",
+        "code_insee":  "92049"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Nanterre",
+        "code_insee":  "92050"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Neuilly-sur-Seine",
+        "code_insee":  "92051"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Le Plessis-Robinson",
+        "code_insee":  "92060"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Puteaux",
+        "code_insee":  "92062"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Rueil-Malmaison",
+        "code_insee":  "92063"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Saint-Cloud",
+        "code_insee":  "92064"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Sceaux",
+        "code_insee":  "92071"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Sèvres",
+        "code_insee":  "92072"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Suresnes",
+        "code_insee":  "92073"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Vanves",
+        "code_insee":  "92075"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Vaucresson",
+        "code_insee":  "92076"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Ville-d\u0027Avray",
+        "code_insee":  "92077"
+    },
+    {
+        "departement_code":  "92",
+        "nom":  "Villeneuve-la-Garenne",
+        "code_insee":  "92078"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Aubervilliers",
+        "code_insee":  "93001"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Aulnay-sous-Bois",
+        "code_insee":  "93005"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Bagnolet",
+        "code_insee":  "93006"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Le Blanc-Mesnil",
+        "code_insee":  "93007"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Bobigny",
+        "code_insee":  "93008"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Bondy",
+        "code_insee":  "93010"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Le Bourget",
+        "code_insee":  "93013"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Clichy-sous-Bois",
+        "code_insee":  "93014"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Coubron",
+        "code_insee":  "93015"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "La Courneuve",
+        "code_insee":  "93027"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Drancy",
+        "code_insee":  "93029"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Dugny",
+        "code_insee":  "93030"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Épinay-sur-Seine",
+        "code_insee":  "93031"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Gagny",
+        "code_insee":  "93032"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Gournay-sur-Marne",
+        "code_insee":  "93033"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "L\u0027Île-Saint-Denis",
+        "code_insee":  "93039"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Les Lilas",
+        "code_insee":  "93045"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Livry-Gargan",
+        "code_insee":  "93046"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Montfermeil",
+        "code_insee":  "93047"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Montreuil",
+        "code_insee":  "93048"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Neuilly-Plaisance",
+        "code_insee":  "93049"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Neuilly-sur-Marne",
+        "code_insee":  "93050"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Noisy-le-Grand",
+        "code_insee":  "93051"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Noisy-le-Sec",
+        "code_insee":  "93053"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Pantin",
+        "code_insee":  "93055"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Les Pavillons-sous-Bois",
+        "code_insee":  "93057"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Le Pré-Saint-Gervais",
+        "code_insee":  "93061"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Le Raincy",
+        "code_insee":  "93062"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Romainville",
+        "code_insee":  "93063"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Rosny-sous-Bois",
+        "code_insee":  "93064"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Saint-Denis",
+        "code_insee":  "93066"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Saint-Ouen-sur-Seine",
+        "code_insee":  "93070"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Sevran",
+        "code_insee":  "93071"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Stains",
+        "code_insee":  "93072"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Tremblay-en-France",
+        "code_insee":  "93073"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Vaujours",
+        "code_insee":  "93074"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Villemomble",
+        "code_insee":  "93077"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Villepinte",
+        "code_insee":  "93078"
+    },
+    {
+        "departement_code":  "93",
+        "nom":  "Villetaneuse",
+        "code_insee":  "93079"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Ablon-sur-Seine",
+        "code_insee":  "94001"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Alfortville",
+        "code_insee":  "94002"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Arcueil",
+        "code_insee":  "94003"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Boissy-Saint-Léger",
+        "code_insee":  "94004"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Bonneuil-sur-Marne",
+        "code_insee":  "94011"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Bry-sur-Marne",
+        "code_insee":  "94015"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Cachan",
+        "code_insee":  "94016"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Champigny-sur-Marne",
+        "code_insee":  "94017"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Charenton-le-Pont",
+        "code_insee":  "94018"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Chennevières-sur-Marne",
+        "code_insee":  "94019"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Chevilly-Larue",
+        "code_insee":  "94021"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Choisy-le-Roi",
+        "code_insee":  "94022"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Créteil",
+        "code_insee":  "94028"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Fontenay-sous-Bois",
+        "code_insee":  "94033"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Fresnes",
+        "code_insee":  "94034"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Gentilly",
+        "code_insee":  "94037"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "L\u0027Haÿ-les-Roses",
+        "code_insee":  "94038"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Ivry-sur-Seine",
+        "code_insee":  "94041"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Joinville-le-Pont",
+        "code_insee":  "94042"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Le Kremlin-Bicêtre",
+        "code_insee":  "94043"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Limeil-Brévannes",
+        "code_insee":  "94044"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Maisons-Alfort",
+        "code_insee":  "94046"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Mandres-les-Roses",
+        "code_insee":  "94047"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Marolles-en-Brie",
+        "code_insee":  "94048"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Nogent-sur-Marne",
+        "code_insee":  "94052"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Noiseau",
+        "code_insee":  "94053"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Orly",
+        "code_insee":  "94054"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Ormesson-sur-Marne",
+        "code_insee":  "94055"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Périgny",
+        "code_insee":  "94056"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Le Perreux-sur-Marne",
+        "code_insee":  "94058"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Le Plessis-Trévise",
+        "code_insee":  "94059"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "La Queue-en-Brie",
+        "code_insee":  "94060"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Rungis",
+        "code_insee":  "94065"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Saint-Mandé",
+        "code_insee":  "94067"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Saint-Maur-des-Fossés",
+        "code_insee":  "94068"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Saint-Maurice",
+        "code_insee":  "94069"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Santeny",
+        "code_insee":  "94070"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Sucy-en-Brie",
+        "code_insee":  "94071"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Thiais",
+        "code_insee":  "94073"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Valenton",
+        "code_insee":  "94074"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Villecresnes",
+        "code_insee":  "94075"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Villejuif",
+        "code_insee":  "94076"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Villeneuve-le-Roi",
+        "code_insee":  "94077"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Villeneuve-Saint-Georges",
+        "code_insee":  "94078"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Villiers-sur-Marne",
+        "code_insee":  "94079"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Vincennes",
+        "code_insee":  "94080"
+    },
+    {
+        "departement_code":  "94",
+        "nom":  "Vitry-sur-Seine",
+        "code_insee":  "94081"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Ableiges",
+        "code_insee":  "95002"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Aincourt",
+        "code_insee":  "95008"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Ambleville",
+        "code_insee":  "95011"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Amenucourt",
+        "code_insee":  "95012"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Andilly",
+        "code_insee":  "95014"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Argenteuil",
+        "code_insee":  "95018"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Arnouville",
+        "code_insee":  "95019"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Arronville",
+        "code_insee":  "95023"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Arthies",
+        "code_insee":  "95024"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Asnières-sur-Oise",
+        "code_insee":  "95026"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Attainville",
+        "code_insee":  "95028"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Auvers-sur-Oise",
+        "code_insee":  "95039"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Avernes",
+        "code_insee":  "95040"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Baillet-en-France",
+        "code_insee":  "95042"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Banthelu",
+        "code_insee":  "95046"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Beauchamp",
+        "code_insee":  "95051"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Beaumont-sur-Oise",
+        "code_insee":  "95052"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Le Bellay-en-Vexin",
+        "code_insee":  "95054"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Bellefontaine",
+        "code_insee":  "95055"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Belloy-en-France",
+        "code_insee":  "95056"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Bernes-sur-Oise",
+        "code_insee":  "95058"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Berville",
+        "code_insee":  "95059"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Bessancourt",
+        "code_insee":  "95060"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Béthemont-la-Forêt",
+        "code_insee":  "95061"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Bezons",
+        "code_insee":  "95063"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Boisemont",
+        "code_insee":  "95074"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Boissy-l\u0027Aillerie",
+        "code_insee":  "95078"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Bonneuil-en-France",
+        "code_insee":  "95088"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Bouffémont",
+        "code_insee":  "95091"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Bouqueval",
+        "code_insee":  "95094"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Bray-et-Lû",
+        "code_insee":  "95101"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Bréançon",
+        "code_insee":  "95102"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Brignancourt",
+        "code_insee":  "95110"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Bruyères-sur-Oise",
+        "code_insee":  "95116"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Buhy",
+        "code_insee":  "95119"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Butry-sur-Oise",
+        "code_insee":  "95120"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Cergy",
+        "code_insee":  "95127"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Champagne-sur-Oise",
+        "code_insee":  "95134"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "La Chapelle-en-Vexin",
+        "code_insee":  "95139"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Charmont",
+        "code_insee":  "95141"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Chars",
+        "code_insee":  "95142"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Châtenay-en-France",
+        "code_insee":  "95144"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Chaumontel",
+        "code_insee":  "95149"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Chaussy",
+        "code_insee":  "95150"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Chauvry",
+        "code_insee":  "95151"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Chennevières-lès-Louvres",
+        "code_insee":  "95154"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Chérence",
+        "code_insee":  "95157"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Cléry-en-Vexin",
+        "code_insee":  "95166"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Commeny",
+        "code_insee":  "95169"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Condécourt",
+        "code_insee":  "95170"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Cormeilles-en-Parisis",
+        "code_insee":  "95176"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Cormeilles-en-Vexin",
+        "code_insee":  "95177"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Courcelles-sur-Viosne",
+        "code_insee":  "95181"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Courdimanche",
+        "code_insee":  "95183"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Deuil-la-Barre",
+        "code_insee":  "95197"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Domont",
+        "code_insee":  "95199"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Eaubonne",
+        "code_insee":  "95203"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Écouen",
+        "code_insee":  "95205"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Enghien-les-Bains",
+        "code_insee":  "95210"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Ennery",
+        "code_insee":  "95211"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Épiais-lès-Louvres",
+        "code_insee":  "95212"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Épiais-Rhus",
+        "code_insee":  "95213"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Épinay-Champlâtreux",
+        "code_insee":  "95214"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Éragny",
+        "code_insee":  "95218"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Ermont",
+        "code_insee":  "95219"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Ézanville",
+        "code_insee":  "95229"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Fontenay-en-Parisis",
+        "code_insee":  "95241"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Fosses",
+        "code_insee":  "95250"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Franconville",
+        "code_insee":  "95252"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Frémainville",
+        "code_insee":  "95253"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Frémécourt",
+        "code_insee":  "95254"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Frépillon",
+        "code_insee":  "95256"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "La Frette-sur-Seine",
+        "code_insee":  "95257"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Frouville",
+        "code_insee":  "95258"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Garges-lès-Gonesse",
+        "code_insee":  "95268"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Genainville",
+        "code_insee":  "95270"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Génicourt",
+        "code_insee":  "95271"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Gonesse",
+        "code_insee":  "95277"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Goussainville",
+        "code_insee":  "95280"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Grisy-les-Plâtres",
+        "code_insee":  "95287"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Groslay",
+        "code_insee":  "95288"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Guiry-en-Vexin",
+        "code_insee":  "95295"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Haravilliers",
+        "code_insee":  "95298"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Haute-Isle",
+        "code_insee":  "95301"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Le Heaulme",
+        "code_insee":  "95303"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Hédouville",
+        "code_insee":  "95304"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Herblay-sur-Seine",
+        "code_insee":  "95306"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Hérouville-en-Vexin",
+        "code_insee":  "95308"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Hodent",
+        "code_insee":  "95309"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "L\u0027Isle-Adam",
+        "code_insee":  "95313"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Jagny-sous-Bois",
+        "code_insee":  "95316"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Jouy-le-Moutier",
+        "code_insee":  "95323"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Labbeville",
+        "code_insee":  "95328"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Lassy",
+        "code_insee":  "95331"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Livilliers",
+        "code_insee":  "95341"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Longuesse",
+        "code_insee":  "95348"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Louvres",
+        "code_insee":  "95351"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Luzarches",
+        "code_insee":  "95352"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Maffliers",
+        "code_insee":  "95353"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Magny-en-Vexin",
+        "code_insee":  "95355"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Mareil-en-France",
+        "code_insee":  "95365"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Margency",
+        "code_insee":  "95369"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Marines",
+        "code_insee":  "95370"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Marly-la-Ville",
+        "code_insee":  "95371"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Maudétour-en-Vexin",
+        "code_insee":  "95379"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Menouville",
+        "code_insee":  "95387"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Menucourt",
+        "code_insee":  "95388"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Mériel",
+        "code_insee":  "95392"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Méry-sur-Oise",
+        "code_insee":  "95394"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Le Mesnil-Aubry",
+        "code_insee":  "95395"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Moisselles",
+        "code_insee":  "95409"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Montgeroult",
+        "code_insee":  "95422"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Montigny-lès-Cormeilles",
+        "code_insee":  "95424"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Montlignon",
+        "code_insee":  "95426"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Montmagny",
+        "code_insee":  "95427"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Montmorency",
+        "code_insee":  "95428"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Montreuil-sur-Epte",
+        "code_insee":  "95429"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Montsoult",
+        "code_insee":  "95430"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Mours",
+        "code_insee":  "95436"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Moussy",
+        "code_insee":  "95438"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Nerville-la-Forêt",
+        "code_insee":  "95445"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Nesles-la-Vallée",
+        "code_insee":  "95446"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Neuilly-en-Vexin",
+        "code_insee":  "95447"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Neuville-sur-Oise",
+        "code_insee":  "95450"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Nointel",
+        "code_insee":  "95452"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Noisy-sur-Oise",
+        "code_insee":  "95456"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Nucourt",
+        "code_insee":  "95459"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Omerville",
+        "code_insee":  "95462"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Osny",
+        "code_insee":  "95476"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Parmain",
+        "code_insee":  "95480"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Le Perchay",
+        "code_insee":  "95483"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Persan",
+        "code_insee":  "95487"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Pierrelaye",
+        "code_insee":  "95488"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Piscop",
+        "code_insee":  "95489"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Le Plessis-Bouchard",
+        "code_insee":  "95491"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Le Plessis-Gassot",
+        "code_insee":  "95492"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Le Plessis-Luzarches",
+        "code_insee":  "95493"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Pontoise",
+        "code_insee":  "95500"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Presles",
+        "code_insee":  "95504"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Puiseux-en-France",
+        "code_insee":  "95509"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Puiseux-Pontoise",
+        "code_insee":  "95510"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "La Roche-Guyon",
+        "code_insee":  "95523"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Roissy-en-France",
+        "code_insee":  "95527"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Ronquerolles",
+        "code_insee":  "95529"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Sagy",
+        "code_insee":  "95535"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Saint-Brice-sous-Forêt",
+        "code_insee":  "95539"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Saint-Clair-sur-Epte",
+        "code_insee":  "95541"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Saint-Cyr-en-Arthies",
+        "code_insee":  "95543"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Saint-Gervais",
+        "code_insee":  "95554"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Saint-Gratien",
+        "code_insee":  "95555"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Saint-Leu-la-Forêt",
+        "code_insee":  "95563"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Saint-Martin-du-Tertre",
+        "code_insee":  "95566"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Saint-Ouen-l\u0027Aumône",
+        "code_insee":  "95572"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Saint-Prix",
+        "code_insee":  "95574"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Saint-Witz",
+        "code_insee":  "95580"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Sannois",
+        "code_insee":  "95582"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Santeuil",
+        "code_insee":  "95584"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Sarcelles",
+        "code_insee":  "95585"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Seraincourt",
+        "code_insee":  "95592"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Seugy",
+        "code_insee":  "95594"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Soisy-sous-Montmorency",
+        "code_insee":  "95598"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Survilliers",
+        "code_insee":  "95604"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Taverny",
+        "code_insee":  "95607"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Théméricourt",
+        "code_insee":  "95610"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Theuville",
+        "code_insee":  "95611"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Le Thillay",
+        "code_insee":  "95612"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Us",
+        "code_insee":  "95625"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Vallangoujard",
+        "code_insee":  "95627"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Valmondois",
+        "code_insee":  "95628"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Vaudherland",
+        "code_insee":  "95633"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Vauréal",
+        "code_insee":  "95637"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Vémars",
+        "code_insee":  "95641"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Vétheuil",
+        "code_insee":  "95651"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Viarmes",
+        "code_insee":  "95652"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Vienne-en-Arthies",
+        "code_insee":  "95656"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Vigny",
+        "code_insee":  "95658"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Villaines-sous-Bois",
+        "code_insee":  "95660"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Villeron",
+        "code_insee":  "95675"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Villers-en-Arthies",
+        "code_insee":  "95676"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Villiers-Adam",
+        "code_insee":  "95678"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Villiers-le-Bel",
+        "code_insee":  "95680"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Villiers-le-Sec",
+        "code_insee":  "95682"
+    },
+    {
+        "departement_code":  "95",
+        "nom":  "Wy-dit-Joli-Village",
+        "code_insee":  "95690"
+    }
+]

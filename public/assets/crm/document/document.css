@@ -1,0 +1,27 @@
+
+    /* FORCER LE MODAL DE DOCUMENT AU-DESSUS DE TOUT */
+    #addDocumentModal.modal {
+        z-index: 99999 !important;
+    }
+
+    #addDocumentModal .modal-backdrop {
+        z-index: 99998 !important;
+    }
+
+    /* S'assurer que le modal est au-dessus de tous les autres modals */
+    .modal.fade.show {
+        z-index: 99999 !important;
+    }
+
+    .modal-backdrop.fade.show {
+        z-index: 99998 !important;
+    }
+
+    /* Spécifiquement pour le modal de document */
+    #addDocumentModal {
+        z-index: 99999 !important;
+    }
+
+    #addDocumentModal .modal-dialog {
+        z-index: 100000 !important;
+    }

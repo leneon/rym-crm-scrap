@@ -1,0 +1,10 @@
+.btn-primary {
+  color: white !important;
+  background-color: #0A1F44 !important;
+  border-color: #0A1F44 !important;
+  box-shadow: 0 0.125rem 0.25rem 0 rgb(105 108 255 / 40%) !important;
+}
+
+.card {
+  border-radius: 10px;
+}

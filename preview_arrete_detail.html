@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apercu - Detail Arrete</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        body { background: #f5f6fa; padding: 20px; }
+        .modal-content { border-radius: 8px; overflow: hidden; }
+        /* Styles arrete */
+        .arrete-detail-container { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+        .arrete-header { border-bottom: 2px solid #e9ecef; padding-bottom: 12px; }
+        .arrete-block { padding: 6px 10px; border-radius: 4px; font-size: 0.88rem; line-height: 1.65; }
+        .arrete-block-icon { display: inline-block; width: 20px; text-align: center; margin-right: 4px; font-size: 0.75rem; opacity: 0.6; }
+        .arrete-section-vu { background: #f8f9fa; border-left: 3px solid #adb5bd; color: #495057; }
+        .arrete-section-considerant { background: #eaf2f8; border-left: 3px solid #2980b9; color: #1a3c5e; }
+        .arrete-section-arrete { background: #e8f5e9; border-left: 3px solid #27ae60; color: #1b5e20; font-weight: 600; }
+        .arrete-section-article { background: #fff; border-left: 3px solid #27ae60; color: #212529; }
+        .arrete-section-signataire { background: #faf5ff; border-left: 3px solid #8e44ad; color: #4a235a; font-style: italic; }
+        .arrete-texte-integral::-webkit-scrollbar { width: 6px; }
+        .arrete-texte-integral::-webkit-scrollbar-thumb { background: #bdc3c7; border-radius: 3px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h3 class="mb-4 text-center text-muted">Apercu - Vue Detail Arrete</h3>
+
+    <!-- Simuler le modal -->
+    <div class="card shadow" style="max-width: 900px; margin: 0 auto;">
+        <div class="card-header" style="background-color: #0A1F44; color: #fff;">
+            <h5 class="mb-0"><i class="fas fa-file-signature mr-2"></i>Details de l'arrete</h5>
+        </div>
+        <div class="card-body" id="arreteDetailsContent"></div>
+        <div class="card-footer text-right">
+            <button class="btn btn-secondary">Fermer</button>
+            <button class="btn btn-danger"><i class="fas fa-file-pdf mr-2"></i>Voir le PDF</button>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.2/js/bootstrap.bundle.min.js"></script>
+<script>
+// Donnees de test (arrete_21.pdf)
+const mockData = {
+    numeroArrete: "26-0181 HI URG",
+    titreArrete: "Arrete prefectoral relatif a un danger ponctuel imminent pour la sante publique",
+    typeArrete: "INSALUBRITE",
+    dateArrete: "2026-03-15",
+    dateCreation: "2026-03-18T10:30:00",
+    departementArrete: "Seine-Saint-Denis (93)",
+    communeArrete: "SAINT-DENIS",
+    autoriteType: "PREFET",
+    autoriteEmettrice: "Le Prefet de la Seine-Saint-Denis",
+    portailCommuneNom: "Saint-Denis WebDelib+",
+    portailCodeInsee: "93066",
+    portailCodePostal: "93200",
+    immeubles: "42:IMM-042:5 Rue Jules Genovesi:5 Rue Jules Genovesi:93200:SAINT-DENIS||",
+    mesuresImposees: "Article 1 : L'immeuble sis 5 Rue Jules Genovesi a SAINT-DENIS (93200) est declare en situation de danger ponctuel imminent pour la sante publique.\n\nArticle 2 : Les proprietaires doivent realiser dans un delai de 48 heures les travaux suivants :\n- Remise en etat du systeme d'evacuation des eaux usees\n- Traitement de l'humidite envahissante dans le logement du 3eme etage\n- Verification et remise aux normes de l'installation electrique",
+    delaisEcheances: "- Travaux d'urgence : 48 heures a compter de la notification\n- Rapport d'expertise : 15 jours\n- Verification finale : 1 mois",
+    texteIntegral: "Agence regionale de sante\n\nDepartement Sante Environnement\n\nDossier : 2026/DD93/00148\n\nImmeuble sis : 5 Rue Jules Genovesi a SAINT-DENIS (93200)\nLogement situe au 3eme etage, porte face\n\nReferences cadastrales : BN 22\n\nProprietaires : Madame ASLAM Balquees et Monsieur ASLAM Fiaz\nDomicilies au 26 rue du Bocage a L'Ile-Saint-Denis (93450)\n\nARRETE PREFECTORAL N 26-0181 HI URG\nRelatif a un danger ponctuel imminent pour la sante publique\nLE PREFET DE LA SEINE-SAINT-DENIS\n\nChevalier de la Legion d'honneur\nChevalier de l'Ordre National du merite\n\nVU le code de la sante publique, Livre III, Titre 1er et notamment son article L. 1311-4 et les articles R. 1331-14 et suivants\n\nVU le decret 2004-374 du 29 avril 2004 relatif aux pouvoirs des prefets, a l'organisation et a l'action des services de l'Etat dans les regions et departements\n\nCONSIDERANT que le rapport de visite du service communal d'hygiene et de sante en date du 22 janvier 2026 a mis en evidence un danger imminent pour la sante des occupants du logement situe au 3eme etage\n\nCONSIDERANT que les desordres constates, notamment l'humidite envahissante, les moisissures et le dysfonctionnement du systeme d'evacuation des eaux usees, constituent un risque sanitaire grave et immediat\n\nArticle 1 : L'immeuble sis 5 Rue Jules Genovesi a SAINT-DENIS est declare en situation de danger ponctuel imminent pour la sante publique.\n\nArticle 2 : Madame ASLAM Balquees et Monsieur ASLAM Fiaz, proprietaires, sont mis en demeure de realiser les travaux necessaires dans un delai de 48 heures.\n\nArticle 3 : En cas de non-execution des mesures prescrites, il sera procede d'office aux travaux necessaires aux frais des proprietaires.\n\nArticle 4 : Le present arrete sera notifie aux proprietaires.\n\nLe Prefet de la Seine-Saint-Denis\nPour le Prefet et par delegation",
+    urlSource: "https://webdelibplus.saint-denis.fr/jsp/openfile.jsp?id=123",
+    hasPdfLocal: true
+};
+
+// Copier la fonction displayArreteDetails
+const esc = (text) => {
+    if (!text) return '';
+    const div = document.createElement('div');
+    div.textContent = text;
+    return div.innerHTML;
+};
+
+const formatDate = (dateStr) => {
+    if (!dateStr) return '<span class="text-muted">N/A</span>';
+    try {
+        const d = new Date(dateStr);
+        if (isNaN(d.getTime())) return esc(dateStr);
+        return d.toLocaleDateString('fr-FR', { year: 'numeric', month: 'long', day: 'numeric' });
+    } catch (e) { return esc(dateStr); }
+};
+
+const typeBadge = (type) => {
+    if (!type) return '';
+    const colors = {
+        'PERIL_IMMINENT':'background:#c0392b;color:#fff','PERIL_ORDINAIRE':'background:#e67e22;color:#fff',
+        'INSALUBRITE':'background:#8e44ad;color:#fff','MISE_EN_SECURITE':'background:#2980b9;color:#fff',
+        'INTERDICTION_OCCUPER':'background:#e74c3c;color:#fff','EVACUATION':'background:#c0392b;color:#fff',
+        'MISE_EN_DEMEURE':'background:#d35400;color:#fff','FERMETURE_ADMIN':'background:#7f8c8d;color:#fff',
+    };
+    const labels = {
+        'PERIL_IMMINENT':'Peril imminent','PERIL_ORDINAIRE':'Peril ordinaire','INSALUBRITE':'Insalubrite',
+        'MISE_EN_SECURITE':'Mise en securite','INTERDICTION_OCCUPER':'Interdiction d\'occuper',
+        'EVACUATION':'Evacuation','MISE_EN_DEMEURE':'Mise en demeure','FERMETURE_ADMIN':'Fermeture administrative',
+    };
+    const style = colors[type]||'background:#6c757d;color:#fff';
+    return `<span class="badge px-3 py-2" style="${style};font-size:0.85rem;border-radius:4px;">${esc(labels[type]||type)}</span>`;
+};
+
+const formatArreteText = (text) => {
+    if (!text) return '<span class="text-muted font-italic">Aucun texte disponible</span>';
+    let normalized = text.toString().replace(/\r\n?/g, '\n').trim();
+    normalized = normalized.replace(/(?:Publie|publie)\s+le\s+\d{1,2}\/\d{1,2}\/\d{4}/gi, '');
+    normalized = normalized.replace(/Page\s+\d+\s*\/\s*\d+/gi, '').trim();
+    if (!normalized) return '<span class="text-muted font-italic">Texte non disponible</span>';
+
+    if (!normalized.includes('\n') && normalized.length > 300) {
+        normalized = normalized
+            .replace(/\s+(VU\s)/gi, '\n\n$1')
+            .replace(/\s+(CONSIDERANT)\s/gi, '\n\n$1 ')
+            .replace(/\s+(ARR[EE]T[EE]\s)/gi, '\n\n$1')
+            .replace(/\s+(Article\s+\d)/gi, '\n\n$1')
+            .replace(/\s+(Le Pr[ee]fet|Le Maire|La Maire)/gi, '\n\n$1');
+    }
+
+    const blocks = normalized.split(/\n{2,}/).map(b => b.trim()).filter(Boolean);
+    const sectionPatterns = [
+        { re: /^(VU)\b/i, cls: 'arrete-section-vu', icon: 'fas fa-eye' },
+        { re: /^(CONSIDERANT)\b/i, cls: 'arrete-section-considerant', icon: 'fas fa-balance-scale' },
+        { re: /^(ARR[EE]T[EE])\b/i, cls: 'arrete-section-arrete', icon: 'fas fa-gavel' },
+        { re: /^(Article\s+\d)/i, cls: 'arrete-section-article', icon: 'fas fa-paragraph' },
+        { re: /^(Le Pr[ee]fet|Le Maire|La Maire)\b/i, cls: 'arrete-section-signataire', icon: 'fas fa-user-tie' },
+    ];
+    return blocks.map(block => {
+        const lines = block.split('\n').map(l => l.trim()).filter(Boolean);
+        if (!lines.length) return '';
+        let sectionCls = '', sectionIcon = '';
+        for (const sp of sectionPatterns) {
+            if (sp.re.test(lines[0])) { sectionCls = sp.cls; sectionIcon = sp.icon; break; }
+        }
+        const isListBlock = lines.length > 1 && lines.every(l => /^([-*]\s+|\d+[.)]\s+)/.test(l));
+        if (isListBlock) {
+            const items = lines.map(l => l.replace(/^([-*]\s+|\d+[.)]\s+)/, '').trim()).filter(Boolean).map(l => `<li>${esc(l)}</li>`).join('');
+            return `<ul class="mb-2 pl-4">${items}</ul>`;
+        }
+        const content = lines.map(l => esc(l)).join('<br>');
+        if (sectionCls) return `<div class="arrete-block ${sectionCls} mb-2"><span class="arrete-block-icon"><i class="${sectionIcon}"></i></span> ${content}</div>`;
+        return `<p class="arrete-block mb-2">${content}</p>`;
+    }).join('');
+};
+
+// Render
+const data = mockData;
+let html = '<div class="arrete-detail-container">';
+html += '<div class="arrete-header mb-4"><div class="d-flex align-items-start justify-content-between flex-wrap"><div><h4 class="mb-1" style="color:#0A1F44;font-weight:700;">'+esc(data.titreArrete)+'</h4><span class="text-muted" style="font-size:0.9rem;">Ref. '+esc(data.numeroArrete)+'</span></div><div class="text-right mt-1">'+typeBadge(data.typeArrete)+'<br><small class="text-muted mt-1 d-inline-block"><i class="far fa-calendar-alt mr-1"></i>'+formatDate(data.dateArrete)+'</small></div></div></div>';
+
+html += '<div class="row"><div class="col-md-6 mb-3"><div class="card border-0 shadow-sm h-100"><div class="card-header border-0" style="background:#f0f4f8;"><i class="fas fa-map-marker-alt mr-2" style="color:#2980b9;"></i><strong>Localisation</strong></div><div class="card-body py-2"><table class="table table-sm table-borderless mb-0" style="font-size:0.9rem;"><tr><td class="text-muted" style="width:35%;">Commune</td><td class="font-weight-bold">'+esc(data.communeArrete)+'</td></tr><tr><td class="text-muted">Departement</td><td>'+esc(data.departementArrete)+'</td></tr><tr><td class="text-muted">Code INSEE</td><td>'+esc(data.portailCodeInsee)+'</td></tr></table></div></div></div>';
+html += '<div class="col-md-6 mb-3"><div class="card border-0 shadow-sm h-100"><div class="card-header border-0" style="background:#f0f4f8;"><i class="fas fa-university mr-2" style="color:#8e44ad;"></i><strong>Autorite</strong></div><div class="card-body py-2"><table class="table table-sm table-borderless mb-0" style="font-size:0.9rem;"><tr><td class="text-muted" style="width:35%;">Type</td><td class="font-weight-bold">'+esc(data.autoriteType)+'</td></tr><tr><td class="text-muted">Signataire</td><td>'+esc(data.autoriteEmettrice)+'</td></tr><tr><td class="text-muted">Portail</td><td>'+esc(data.portailCommuneNom)+'</td></tr></table></div></div></div></div>';
+
+html += '<div class="card border-0 shadow-sm mb-3"><div class="card-header border-0" style="background:#f0f4f8;"><i class="fas fa-building mr-2" style="color:#27ae60;"></i><strong>Immeuble(s)</strong></div><div class="card-body py-2"><div class="d-flex align-items-center py-1"><i class="fas fa-building mr-3" style="color:#27ae60;font-size:1.2rem;"></i><div><a href="#" class="font-weight-bold" style="color:#0A1F44;">5 Rue Jules Genovesi</a><br><small class="text-muted"><i class="fas fa-map-pin mr-1"></i>5 Rue Jules Genovesi, 93200 SAINT-DENIS</small></div></div></div></div>';
+
+html += '<div class="card border-0 shadow-sm mb-3"><div class="card-header border-0" style="background:#fef5e7;border-left:4px solid #e67e22;"><i class="fas fa-exclamation-triangle mr-2" style="color:#e67e22;"></i><strong>Mesures imposees</strong></div><div class="card-body"><div class="text-justify" style="font-size:0.9rem;line-height:1.6;">'+formatArreteText(data.mesuresImposees)+'</div></div></div>';
+html += '<div class="card border-0 shadow-sm mb-3"><div class="card-header border-0" style="background:#fef5e7;border-left:4px solid #d35400;"><i class="far fa-clock mr-2" style="color:#d35400;"></i><strong>Delais et echeances</strong></div><div class="card-body"><div class="text-justify" style="font-size:0.9rem;line-height:1.6;">'+formatArreteText(data.delaisEcheances)+'</div></div></div>';
+
+const wordCount = data.texteIntegral.split(/\s+/).filter(Boolean).length;
+html += '<div class="card border-0 shadow-sm mb-3"><div class="card-header border-0 d-flex align-items-center justify-content-between" style="background:#eaf2f8;border-left:4px solid #2980b9;cursor:pointer;" onclick="$(\'#arreteTexteIntegral\').slideToggle(200);$(this).find(\'.toggle-icon\').toggleClass(\'fa-chevron-down fa-chevron-up\');">';
+html += '<div><i class="fas fa-file-alt mr-2" style="color:#2980b9;"></i><strong>Texte integral</strong><small class="text-muted ml-2">('+wordCount+' mots)</small></div><i class="fas fa-chevron-down toggle-icon text-muted"></i></div>';
+html += '<div class="card-body" id="arreteTexteIntegral" style="display:block;"><div class="arrete-texte-integral" style="max-height:500px;overflow-y:auto;padding-right:10px;font-size:0.88rem;line-height:1.7;">'+formatArreteText(data.texteIntegral)+'</div></div></div>';
+
+html += '<div class="text-right mt-2 mb-1"><a href="'+esc(data.urlSource)+'" target="_blank" class="text-muted" style="font-size:0.8rem;"><i class="fas fa-external-link-alt mr-1"></i>Source originale</a></div>';
+html += '</div>';
+
+$('#arreteDetailsContent').html(html);
+</script>
+</body>
+</html>

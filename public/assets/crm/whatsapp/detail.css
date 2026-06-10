@@ -1,0 +1,25 @@
+.btn-primary {
+    color: white !important;
+    background-color: #0A1F44 !important;
+    border-color: #0A1F44 !important;
+    box-shadow: 0 0.125rem 0.25rem 0 rgb(105 108 255 / 40%) !important;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0px !important;
+}
+
+.list {
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 0 0 5px 5px;
+}
+
+.list-items {
+    padding: 10px 5px;
+}
+
+.list-items:hover {
+    background-color: #ffab005c;
+}

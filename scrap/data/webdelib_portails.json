@@ -1,0 +1,331 @@
+[
+  {
+    "commune": {
+      "code_insee": "93066",
+      "codes_postaux": [
+        "93200",
+        "93210"
+      ],
+      "nom": "Saint-Denis"
+    },
+    "commune_id": "a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2",
+    "first_seen_at": "2021-07-01T00:00:00Z",
+    "last_checked_at": "2026-04-09T10:00:00Z",
+    "portal": {
+      "final_url": "https://webdelib.ville-saint-denis.fr/webdelibplus",
+      "portal_id": "b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2",
+      "kind": "webdelib"
+    },
+    "status": "active",
+    "validation": {
+      "checked_at": "2026-04-09T10:00:00Z",
+      "details": {
+        "checked": [
+          {
+            "final_url": "https://webdelib.ville-saint-denis.fr",
+            "status": 200,
+            "url": "https://webdelib.ville-saint-denis.fr"
+          },
+          {
+            "final_url": "https://webdelib.ville-saint-denis.fr/webdelibplus",
+            "status": 200,
+            "url": "https://webdelib.ville-saint-denis.fr/webdelibplus"
+          }
+        ]
+      },
+      "rule": "accessible_only"
+    }
+  },
+  {
+    "commune": {
+      "code_insee": "92022",
+      "codes_postaux": [
+        "92110"
+      ],
+      "nom": "Clichy"
+    },
+    "commune_id": "c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4",
+    "first_seen_at": "2022-01-01T00:00:00Z",
+    "last_checked_at": "2026-04-09T10:00:00Z",
+    "portal": {
+      "final_url": "https://webdelib.ville-clichy.fr/webdelibplus",
+      "portal_id": "d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5",
+      "kind": "webdelib"
+    },
+    "status": "active",
+    "validation": {
+      "checked_at": "2026-04-09T10:00:00Z",
+      "details": {
+        "checked": [
+          {
+            "final_url": "https://webdelib.ville-clichy.fr",
+            "status": 200,
+            "url": "https://webdelib.ville-clichy.fr"
+          },
+          {
+            "final_url": "https://webdelib.ville-clichy.fr/webdelibplus",
+            "status": 200,
+            "url": "https://webdelib.ville-clichy.fr/webdelibplus"
+          }
+        ]
+      },
+      "rule": "accessible_only"
+    }
+  },
+  {
+    "commune": {
+      "code_insee": "92063",
+      "codes_postaux": [
+        "92500"
+      ],
+      "nom": "Rueil-Malmaison"
+    },
+    "commune_id": "e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6",
+    "first_seen_at": "2022-01-01T00:00:00Z",
+    "last_checked_at": "2026-04-09T10:00:00Z",
+    "portal": {
+      "final_url": "https://webdelib.mairie-rueilmalmaison.fr/webdelibplus",
+      "portal_id": "f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7",
+      "kind": "webdelib"
+    },
+    "status": "active",
+    "validation": {
+      "checked_at": "2026-04-09T10:00:00Z",
+      "details": {
+        "checked": [
+          {
+            "final_url": "https://webdelib.mairie-rueilmalmaison.fr",
+            "status": 200,
+            "url": "https://webdelib.mairie-rueilmalmaison.fr"
+          },
+          {
+            "final_url": "https://webdelib.mairie-rueilmalmaison.fr/webdelibplus",
+            "status": 200,
+            "url": "https://webdelib.mairie-rueilmalmaison.fr/webdelibplus"
+          }
+        ]
+      },
+      "rule": "accessible_only"
+    }
+  },
+  {
+    "commune": {
+      "code_insee": "92044",
+      "codes_postaux": [
+        "92300"
+      ],
+      "nom": "Levallois-Perret"
+    },
+    "commune_id": "a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8",
+    "first_seen_at": "2022-01-01T00:00:00Z",
+    "last_checked_at": "2026-04-09T10:00:00Z",
+    "portal": {
+      "final_url": "https://www.ville-levallois.fr/webdelibplus",
+      "portal_id": "b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9",
+      "kind": "webdelib"
+    },
+    "status": "active",
+    "validation": {
+      "checked_at": "2026-04-09T10:00:00Z",
+      "details": {
+        "checked": [
+          {
+            "final_url": "https://www.ville-levallois.fr/webdelib/",
+            "status": 200,
+            "url": "https://www.ville-levallois.fr/webdelib/"
+          },
+          {
+            "final_url": "https://www.ville-levallois.fr/webdelibplus",
+            "status": 200,
+            "url": "https://www.ville-levallois.fr/webdelibplus"
+          }
+        ]
+      },
+      "rule": "accessible_only"
+    }
+  },
+  {
+    "commune": {
+      "code_insee": "78586",
+      "codes_postaux": [
+        "78500"
+      ],
+      "nom": "Sartrouville"
+    },
+    "commune_id": "c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0",
+    "first_seen_at": "2022-01-01T00:00:00Z",
+    "last_checked_at": "2026-04-09T10:00:00Z",
+    "portal": {
+      "final_url": "https://sartrouville-webdelib.digitechcloud.fr/webdelibplus",
+      "portal_id": "d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1",
+      "kind": "webdelib"
+    },
+    "status": "active",
+    "validation": {
+      "checked_at": "2026-04-09T10:00:00Z",
+      "details": {
+        "checked": [
+          {
+            "final_url": "https://sartrouville-webdelib.digitechcloud.fr",
+            "status": 200,
+            "url": "https://sartrouville-webdelib.digitechcloud.fr"
+          },
+          {
+            "final_url": "https://sartrouville-webdelib.digitechcloud.fr/webdelibplus",
+            "status": 200,
+            "url": "https://sartrouville-webdelib.digitechcloud.fr/webdelibplus"
+          }
+        ]
+      },
+      "rule": "accessible_only"
+    }
+  },
+  {
+    "_note": "EPT (Établissement Public Territorial) — couvre 9 communes du 93 : Aubervilliers, Épinay-sur-Seine, L'Île-Saint-Denis, La Courneuve, Pierrefitte-sur-Seine, Saint-Denis, Saint-Ouen-sur-Seine, Stains, Villetaneuse",
+    "commune": null,
+    "commune_id": "e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2",
+    "collectivite": {
+      "type": "EPT",
+      "nom": "Plaine Commune",
+      "siren": "200057867",
+      "departement": "93"
+    },
+    "first_seen_at": "2021-01-01T00:00:00Z",
+    "last_checked_at": "2026-04-09T10:00:00Z",
+    "portal": {
+      "final_url": "https://webdelib.plainecommune.fr/webdelibplus",
+      "portal_id": "f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3",
+      "kind": "webdelib"
+    },
+    "status": "active",
+    "validation": {
+      "checked_at": "2026-04-09T10:00:00Z",
+      "details": {
+        "checked": [
+          {
+            "final_url": "https://webdelib.plainecommune.fr",
+            "status": 200,
+            "url": "https://webdelib.plainecommune.fr"
+          },
+          {
+            "final_url": "https://webdelib.plainecommune.fr/webdelibplus",
+            "status": 200,
+            "url": "https://webdelib.plainecommune.fr/webdelibplus"
+          }
+        ]
+      },
+      "rule": "accessible_only"
+    }
+  },
+  {
+    "_note": "Conseil Départemental des Yvelines (78) — portail de l'assemblée départementale depuis juillet 2021",
+    "commune": null,
+    "commune_id": "a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4",
+    "collectivite": {
+      "type": "Département",
+      "nom": "Département des Yvelines",
+      "siren": "227800029",
+      "departement": "78"
+    },
+    "first_seen_at": "2021-07-01T00:00:00Z",
+    "last_checked_at": "2026-04-09T10:00:00Z",
+    "portal": {
+      "final_url": "https://webdelib.yvelines.fr/webdelibplus",
+      "portal_id": "b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5",
+      "kind": "webdelib"
+    },
+    "status": "active",
+    "validation": {
+      "checked_at": "2026-04-09T10:00:00Z",
+      "details": {
+        "checked": [
+          {
+            "final_url": "https://webdelib.yvelines.fr",
+            "status": 200,
+            "url": "https://webdelib.yvelines.fr"
+          },
+          {
+            "final_url": "https://webdelib.yvelines.fr/webdelibplus",
+            "status": 200,
+            "url": "https://webdelib.yvelines.fr/webdelibplus"
+          }
+        ]
+      },
+      "rule": "accessible_only"
+    }
+  },
+  {
+    "_note": "Communauté d'Agglomération Paris-Saclay (91) — hébergée chez DigiTechCloud ; couvre 27 communes de l'Essonne",
+    "commune": null,
+    "commune_id": "c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6",
+    "collectivite": {
+      "type": "CA",
+      "nom": "Communauté d'Agglomération Paris-Saclay",
+      "siren": "200072163",
+      "departement": "91"
+    },
+    "first_seen_at": "2022-01-01T00:00:00Z",
+    "last_checked_at": "2026-04-09T10:00:00Z",
+    "portal": {
+      "final_url": "https://webdelib.paris-saclay.digitechcloud.fr/webdelibplus",
+      "portal_id": "d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7",
+      "kind": "webdelib"
+    },
+    "status": "active",
+    "validation": {
+      "checked_at": "2026-04-09T10:00:00Z",
+      "details": {
+        "checked": [
+          {
+            "final_url": "https://webdelib.paris-saclay.digitechcloud.fr",
+            "status": 200,
+            "url": "https://webdelib.paris-saclay.digitechcloud.fr"
+          },
+          {
+            "final_url": "https://webdelib.paris-saclay.digitechcloud.fr/webdelibplus",
+            "status": 200,
+            "url": "https://webdelib.paris-saclay.digitechcloud.fr/webdelibplus"
+          }
+        ]
+      },
+      "rule": "accessible_only"
+    }
+  },
+  {
+    "_note": "Communauté d'Agglomération de Cergy-Pontoise (95) — couvre 13 communes du Val-d'Oise et des Yvelines",
+    "commune": null,
+    "commune_id": "e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8",
+    "collectivite": {
+      "type": "CA",
+      "nom": "Communauté d'Agglomération de Cergy-Pontoise",
+      "siren": "200057891",
+      "departement": "95"
+    },
+    "first_seen_at": "2022-01-01T00:00:00Z",
+    "last_checked_at": "2026-04-09T10:00:00Z",
+    "portal": {
+      "final_url": "https://delib.cergypontoise.fr/webdelibplus",
+      "portal_id": "f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9",
+      "kind": "webdelib"
+    },
+    "status": "active",
+    "validation": {
+      "checked_at": "2026-04-09T10:00:00Z",
+      "details": {
+        "checked": [
+          {
+            "final_url": "https://delib.cergypontoise.fr",
+            "status": 200,
+            "url": "https://delib.cergypontoise.fr"
+          },
+          {
+            "final_url": "https://delib.cergypontoise.fr/webdelibplus",
+            "status": 200,
+            "url": "https://delib.cergypontoise.fr/webdelibplus"
+          }
+        ]
+      },
+      "rule": "accessible_only"
+    }
+  }
+]

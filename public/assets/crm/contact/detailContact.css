@@ -1,0 +1,16 @@
+#existingCompaniesModal.show,
+#addCompanyModal.show {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.content-section {
+    display: none;
+}
+
+.content-section.active {
+    display: block;
+}
+
+.nav-link.active {
+    background-color: #0A1F44 !important;
+}

@@ -1,0 +1,55 @@
+.btn-primary {
+    color: white !important;
+    background-color: #0A1F44 !important;
+    border-color: #0A1F44 !important;
+    box-shadow: 0 0.125rem 0.25rem 0 rgb(105 108 255 / 40%) !important;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0px !important;
+}
+
+.list {
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 0 0 5px 5px;
+}
+
+.list-items {
+    padding: 10px 5px;
+}
+
+.list-items:hover {
+    background-color: #ffab005c;
+}
+
+/* Styles pour les nouvelles modales */
+.modal-header {
+    border-bottom: none;
+    padding: 1.5rem 1.5rem 0.5rem;
+}
+
+.modal-body {
+    padding: 1.5rem;
+}
+
+.modal-footer {
+    border-top: none;
+    padding: 0.5rem 1.5rem 1.5rem;
+    justify-content: center;
+}
+
+.btn-close:focus {
+    box-shadow: none;
+}
+
+/* Animation douce pour l'apparition */
+.modal.fade .modal-dialog {
+    transform: translateY(-50px);
+    transition: transform 0.3s ease-out;
+}
+
+.modal.show .modal-dialog {
+    transform: translateY(0);
+}

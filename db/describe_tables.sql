@@ -1,0 +1,4 @@
+DESCRIBE wbccgroup_arrete_immeuble;
+DESCRIBE wbccgroup_immeuble_document;
+DESCRIBE wbccgroup_contact_document;
+DESCRIBE wbccgroup_company_document;

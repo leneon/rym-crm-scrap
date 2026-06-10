@@ -1,0 +1,55 @@
+.btn-primary {
+    color: white !important;
+    background-color: #0A1F44 !important;
+    border-color: #0A1F44 !important;
+    box-shadow: 0 0.125rem 0.25rem 0 rgb(105 108 255 / 40%) !important;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0px !important;
+}
+
+.list {
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 0 0 5px 5px;
+}
+
+.list-items {
+    padding: 10px 5px;
+}
+
+.list-items:hover {
+    background-color: #ffab005c;
+}
+
+.btn-group .btn {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.btn-group .btn.active {
+    background-color: rgb(87, 86, 86);
+    color: #fff;
+    border-color: rgb(255, 255, 255);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.btn-group .btn:hover {
+    background-color: rgb(87, 86, 86);
+    color: #fff;
+}
+
+.file-item {
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #f8f9fa;
+}
+
+.file-item:hover {
+    background-color: #e9ecef;
+}

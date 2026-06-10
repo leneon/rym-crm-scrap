@@ -1,0 +1,88 @@
+.btn-primary {
+  color: white !important;
+  background-color: #0A1F44 !important;
+  border-color: #0A1F44 !important;
+  box-shadow: 0 0.125rem 0.25rem 0 rgb(105 108 255 / 40%) !important;
+}
+
+.card {
+  border-radius: 10px;
+}
+
+/* Barre de sélection horizontale */
+.menu-toggle {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.menu-toggle button {
+  background: #0A1F44;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.menu-toggle button:hover {
+  background: #7A0E18;
+  transform: translateY(-2px);
+}
+
+.menu-toggle button.active {
+  background: #7A0E18;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Sections */
+.section-content {
+  display: none;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.section-content.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+select {
+  border: 1px solid #0A1F44;
+  border-radius: 6px;
+  padding: 5px 10px;
+  transition: all 0.3s ease;
+}
+
+select:focus {
+  border-color: #7A0E18;
+  outline: none;
+  box-shadow: 0 0 3px rgba(163, 28, 39, 0.4);
+}
+
+textarea,
+input[type="file"] {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+textarea:focus,
+input[type="file"]:focus {
+  border-color: #0A1F44;
+  box-shadow: 0 0 4px rgba(163, 28, 39, 0.3);
+}
